@@ -1,4 +1,4 @@
-#define PatchVersion "1.23.0.12"
+#define PatchVersion "1.24.0.9"
 
 [Setup]
 AppId={{CBE77F88-A8FA-4C33-8B38-3E4986B7C246}
