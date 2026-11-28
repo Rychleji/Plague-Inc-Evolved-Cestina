@@ -6,14 +6,11 @@ on:
     paths:
       - '.github/workflows/installer.yml'
       - 'Tools/*.ps1'
-      - 'PlagueIncPatchInstaller/*.ps1'
-      - 'PlagueIncPatchInstaller/*.iss'
+      - 'PlagueIncPatchInstaller/**'
+      - 'Original lang/**'
+      - 'en-sharedassets0.assets-1857.txt'
+      - 'game-version.txt'
   workflow_call:
-    inputs:
-      asset-artifact:
-        description: Název artefaktu s přeloženým souborem sharedassets0.assets v kořeni
-        type: string
-        required: true
 
 permissions:
   contents: read
@@ -24,33 +21,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Stáhnout přeložená herní data
-        if: inputs.asset-artifact != ''
-        uses: actions/download-artifact@v4
-        with:
-          name: ${{ inputs.asset-artifact }}
-          path: ${{ runner.temp }}/installer-input
-
-      - name: Připravit přeložený soubor pro kompilátor
-        if: inputs.asset-artifact != ''
-        shell: pwsh
-        run: Copy-Item -LiteralPath "$env:RUNNER_TEMP/installer-input/sharedassets0.assets" -Destination PlagueIncPatchInstaller/sharedassets0.assets
-
-      - name: Ověřit dostupnost UABEA a připravit testovací vstup
-        if: inputs.asset-artifact == ''
-        shell: pwsh
-        run: |
-          ./Tools/Restore-Tool.ps1 -Name UABEA
-          Set-Content -Path PlagueIncPatchInstaller/sharedassets0.assets -Value 'Test kompilace'
-
       - name: Sestavit instalátor pomocí Inno Setup
         shell: pwsh
         run: ./PlagueIncPatchInstaller/Build-Installer.ps1
 
       - name: Uložit sestavený instalátor
-        if: inputs.asset-artifact != ''
         uses: actions/upload-artifact@v4
         with:
           name: cesky-instalator
           path: PlagueIncPatchInstaller/Output/*.exe
           if-no-files-found: error
+          overwrite: true

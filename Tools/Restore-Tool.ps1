@@ -18,6 +18,18 @@ function Get-UabeaExecutable([string] $Directory) {
     if ((Get-FileHash -LiteralPath $assembly -Algorithm SHA256).Hash -ne $expectedHash) {
         throw "UABEA v8 assembly SHA-256 mismatch in $Directory."
     }
+    $patcherFiles = @{
+        'AssetsTools.NET.dll' = 'e169c2c66ea2d948b42311bab6c171a1bac012595cec9fcc2aef0c92d06e9d27'
+        'AssetsTools.NET.MonoCecil.dll' = '6304f4ddee5437213b531acc28963117644480f32a2ac59963cb547f61d491aa'
+        'Mono.Cecil.dll' = '769a59793d4b8885bbbfbc5aee8f57a0d4e34d275c56c60c03994309b87f67e9'
+        'Mono.Cecil.Rocks.dll' = '273292babd45f9f34de5054bd9cdfe1d859a7dbf6f4ad5974fe4ead70698ed5b'
+        'classdata.tpk' = '129e1f80f930415db6779fe6089afa75280cb51462bcee812beab6cd81a764c6'
+    }
+    foreach ($file in $patcherFiles.Keys) {
+        if ((Get-FileHash -LiteralPath (Join-Path $Directory $file) -Algorithm SHA256).Hash -ne $patcherFiles[$file]) {
+            throw "UABEA v8 SHA-256 mismatch for $file."
+        }
+    }
     return $exe.FullName
 }
 

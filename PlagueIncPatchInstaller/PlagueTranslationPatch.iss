@@ -1,14 +1,12 @@
-#define PatchVersion "1.24.0.9"
-
 [Setup]
 AppId={{CBE77F88-A8FA-4C33-8B38-3E4986B7C246}
-AppName=Plague Inc. Evolved čeština {#PatchVersion}
-AppVerName=Plague Inc. Evolved čeština {#PatchVersion}
+AppName=Čeština pro Plague Inc.: Evolved (verze hry {#PatchVersion})
+AppVerName=Čeština pro Plague Inc.: Evolved (verze hry {#PatchVersion})
 AppVersion={#PatchVersion}
 AppPublisher=Radim Nyč
-AppPublisherURL=https://lokalizace.net/localizations/plague-inc
+AppPublisherURL=https://lokalizace.net/localizations/plague-inc-evolved
 AppSupportURL=https://discord.com/invite/uPV75J9
-AppUpdatesURL=https://lokalizace.net/localizations/plague-inc
+AppUpdatesURL=https://lokalizace.net/localizations/plague-inc-evolved
 
 DefaultDirName={code:GetDefaultGameDir}
 AppendDefaultDirName=no
@@ -17,16 +15,21 @@ DisableProgramGroupPage=yes
 DirExistsWarning=no
 
 OutputDir=Output
-OutputBaseFilename=Plague Inc. Evolved čeština {#PatchVersion}
+OutputBaseFilename=PlagueIncEvolved-Cestina-{#PatchVersion}-EN-PL
 
 Compression=lzma2
 SolidCompression=yes
 PrivilegesRequired=admin
+PrivilegesRequiredOverridesAllowed=commandline
 Uninstallable=no
 WizardStyle=modern
 SetupLogging=yes
+SetupMutex=PlagueIncEvolvedCzechInstaller
+ArchitecturesAllowed=x64compatible
+DisableDirPage=no
 
 VersionInfoCompany=Radim Nyč
+VersionInfoVersion={#PatchVersion}
 VersionInfoDescription=Plague Inc. Evolved čeština {#PatchVersion}
 VersionInfoProductName=Plague Inc. Evolved čeština {#PatchVersion}
 VersionInfoProductVersion={#PatchVersion}
@@ -34,11 +37,24 @@ VersionInfoProductVersion={#PatchVersion}
 [Languages]
 Name: "czech"; MessagesFile: "compiler:Languages\Czech.isl"
 
+[Messages]
+WizardSelectTasks=Čeština při spuštění hry
+SelectTasksDesc=Chcete, aby se hra po instalaci spouštěla v češtině?
+SelectTasksLabel2=
+ReadyMemoTasks=Jazyk při spuštění hry:
+
 [Files]
-Source: "sharedassets0.assets"; \
-  DestDir: "{app}\PlagueIncEvolved_Data"; \
-  DestName: "sharedassets0.assets"; \
-  Flags: ignoreversion
+Source: "{#PatcherDir}\LanguagePatcher.exe"; Flags: dontcopy
+Source: "LanguagePatcher.exe.config"; Flags: dontcopy
+Source: "{#UabeaDir}\AssetsTools.NET.dll"; Flags: dontcopy
+Source: "{#UabeaDir}\AssetsTools.NET.MonoCecil.dll"; Flags: dontcopy
+Source: "{#UabeaDir}\Mono.Cecil.dll"; Flags: dontcopy
+Source: "{#UabeaDir}\Mono.Cecil.Rocks.dll"; Flags: dontcopy
+Source: "{#UabeaDir}\classdata.tpk"; Flags: dontcopy
+Source: "AssetsTools-LICENSE.txt"; Flags: dontcopy
+
+[Tasks]
+Name: "activate"; Description: "Automaticky přepnout hru do češtiny"
 
 [Code]
 const
@@ -47,6 +63,22 @@ const
 
 var
   CachedGameDir: string;
+  LanguagePage: TInputOptionWizardPage;
+  MenuLabelUpdated: Boolean;
+
+procedure InitializeWizard;
+begin
+  LanguagePage := CreateInputOptionPage(wpSelectDir, 'Který jazyk chcete nahradit češtinou?',
+    'Překlad pro verzi hry {#PatchVersion}',
+    'Pokud si chcete ponechat angličtinu, vyberte polštinu.',
+    True, False);
+  LanguagePage.Add('Angličtinu (English)');
+  LanguagePage.Add('Polštinu (Polski)');
+  if Lowercase(ExpandConstant('{param:SLOT|en}')) = 'pl' then
+    LanguagePage.SelectedValueIndex := 1
+  else
+    LanguagePage.SelectedValueIndex := 0;
+end;
 
 function NormalizePath(Path: string): string;
 begin
@@ -185,7 +217,7 @@ begin
   if CachedGameDir <> '' then
     Result := CachedGameDir
   else
-    Result := ExpandConstant('{autopf}\Steam\steamapps\common\PlagueIncEvolved');
+    Result := ExpandConstant('{commonpf32}\Steam\steamapps\common\PlagueInc');
 end;
 
 function GetAssetPathFromDir(GameDir: string): string;
@@ -223,6 +255,10 @@ begin
 end;
 
 function PrepareToInstall(var NeedsRestart: Boolean): string;
+var
+  Slot: string;
+  ExitCode: Integer;
+  Output: TExecOutput;
 begin
   Result := '';
 
@@ -231,4 +267,64 @@ begin
     Result := InvalidTargetMessage(ExpandConstant('{app}'));
     Exit;
   end;
+  if not IsDotNetInstalled(net472, 0) then begin
+    Result := 'Pro instalaci je potřeba Microsoft .NET Framework 4.7.2 nebo novější.';
+    Exit;
+  end;
+  if LanguagePage.SelectedValueIndex = 1 then Slot := 'pl' else Slot := 'en';
+  ExtractTemporaryFile('LanguagePatcher.exe');
+  ExtractTemporaryFile('AssetsTools.NET.dll');
+  ExtractTemporaryFile('Mono.Cecil.dll');
+  ExtractTemporaryFile('LanguagePatcher.exe.config');
+  ExtractTemporaryFile('AssetsTools.NET.MonoCecil.dll');
+  ExtractTemporaryFile('Mono.Cecil.Rocks.dll');
+  ExtractTemporaryFile('classdata.tpk');
+  if not ExecAndCaptureOutput(ExpandConstant('{tmp}\LanguagePatcher.exe'),
+    '"' + GetAssetPathFromDir(ExpandConstant('{app}')) + '" ' + Slot,
+    ExpandConstant('{tmp}'), SW_HIDE, ewWaitUntilTerminated, ExitCode, Output) then
+    Result := 'Překladač se nepodařilo spustit. ' + SysErrorMessage(ExitCode)
+  else if ExitCode = 2 then begin
+    MenuLabelUpdated := False;
+    if GetArrayLength(Output.StdErr) > 0 then Log(Output.StdErr[0]);
+  end else if ExitCode <> 0 then begin
+    Result := 'Češtinu se nepodařilo nainstalovat. Ukončete hru i případnou aktualizaci ve Steamu a zkuste to znovu.';
+    if GetArrayLength(Output.StdErr) > 0 then Result := Result + #13#10 + Output.StdErr[0];
+  end else begin
+    MenuLabelUpdated := True;
+    if GetArrayLength(Output.StdOut) > 0 then Log(Output.StdOut[0]);
+  end;
+end;
+
+function WritePlayerPref(const Name, ValueType, Data: string): Boolean;
+var
+  ExitCode: Integer;
+begin
+  Result := ExecAsOriginalUser(ExpandConstant('{sys}\reg.exe'),
+    'ADD "HKCU\Software\Ndemic Creations\Plague Inc Evolved" /v "' + Name +
+    '" /t ' + ValueType + ' /d ' + Data + ' /f /reg:64', '', SW_HIDE, ewWaitUntilTerminated, ExitCode);
+  if Result then Result := ExitCode = 0;
+end;
+
+procedure CurStepChanged(CurStep: TSetupStep);
+var
+  LanguageName, Encoded, Notice: string;
+begin
+  if CurStep <> ssPostInstall then Exit;
+  { Unity stores PlayerPrefs strings as UTF-8 binary, with a terminating zero. }
+  if LanguagePage.SelectedValueIndex = 1 then begin
+    LanguageName := 'Polski';
+    Encoded := '506F6C69736800';
+  end else begin
+    LanguageName := 'English';
+    Encoded := '456E676C69736800';
+  end;
+  if MenuLabelUpdated then LanguageName := 'Čeština'
+  else Notice := 'Čeština je nainstalovaná. Položku v nabídce jazyků se nepodařilo přejmenovat.';
+  if WizardIsTaskSelected('activate') then begin
+    if not WritePlayerPref('Pref_Accessability_Language_h688129488', 'REG_BINARY', Encoded) or
+       not WritePlayerPref('Pref_Accessability_Language_Initialise_h2846896046', 'REG_DWORD', '1') then
+      Notice := Notice + ' Jazyk se nepodařilo nastavit automaticky.';
+  end;
+  if Notice <> '' then
+    SuppressibleMsgBox(Trim(Notice) + ' V nastavení hry vyberte ' + LanguageName + '.', mbInformation, MB_OK, IDOK);
 end;

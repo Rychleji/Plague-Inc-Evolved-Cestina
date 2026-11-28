@@ -1,0 +1,66 @@
+name: Vydání češtiny
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'en-sharedassets0.assets-1857.txt'
+      - 'game-version.txt'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    uses: ./.github/workflows/installer.yml
+
+  release:
+    name: Zveřejnit instalátor
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Stáhnout sestavený instalátor
+        uses: actions/download-artifact@v4
+        with:
+          name: cesky-instalator
+          path: installer
+
+      - name: Vydat novou revizi překladu
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $files = @(Get-ChildItem -LiteralPath installer -File -Filter '*.exe')
+          if ($files.Count -ne 1 -or $files[0].Name -cnotmatch '^PlagueIncEvolved-Cestina-(\d+\.\d+\.\d+\.\d+)-EN-PL\.exe$') {
+            throw 'Artefakt musí obsahovat právě jeden instalátor s verzí hry v názvu.'
+          }
+          $version = $Matches[1]
+          $revision = $env:GITHUB_RUN_NUMBER
+          $tag = "$version-cz.r$revision"
+          $PSNativeCommandUseErrorActionPreference = $false
+          $state = gh release view $tag --json isDraft --jq '.isDraft'
+          $exists = $LASTEXITCODE -eq 0
+          $PSNativeCommandUseErrorActionPreference = $true
+          if ($exists -and $state -eq 'false') {
+            Write-Output "Vydání $tag už je zveřejněné."
+            return
+          }
+          if (!$exists) {
+            $notes = @(
+              "Čeština pro **Plague Inc.: Evolved** pro verzi hry **$version**, revize překladu **$revision**."
+              ''
+              'V části **Assets** stáhni soubor s příponou **.exe**, ukonči hru a spusť instalaci.'
+              ''
+              "[Změna v repozitáři]($env:GITHUB_SERVER_URL/$env:GITHUB_REPOSITORY/commit/$env:GITHUB_SHA)"
+            )
+            $notesFile = Join-Path $env:RUNNER_TEMP 'notes.md'
+            Set-Content -LiteralPath $notesFile -Value $notes -Encoding utf8
+            gh release create $tag --draft --target $env:GITHUB_SHA --title "Čeština pro Plague Inc.: Evolved $version – revize $revision" --notes-file $notesFile
+          }
+          gh release upload $tag $files[0].FullName --clobber
+          $id = gh release view $tag --json databaseId --jq '.databaseId'
+          gh api --method PATCH "repos/$env:GITHUB_REPOSITORY/releases/$id" -F draft=false -f make_latest=legacy --jq '.html_url'
