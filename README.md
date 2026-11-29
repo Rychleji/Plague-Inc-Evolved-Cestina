@@ -14,7 +14,7 @@ První nakažený, první zpráva o epidemii, první závod o lék. S tímhle fa
 2. Ujisti se, že máš hru nainstalovanou přes Steam. Pokud běží, ukonči ji. Spusť stažený instalátor a potvrď žádost Windows o oprávnění správce.
 3. Zkontroluj cílovou složku. Instalátor ji zkusí najít i v knihovnách Steamu na dalších discích. Pokud ji nenajde, klikni v knihovně Steamu na hru pravým tlačítkem a vyber **Spravovat → Procházet místní soubory**. V instalátoru vyber složku, která se otevřela a obsahuje podsložku `PlagueIncEvolved_Data`.
 4. V instalátoru vyber, který jazyk chceš nahradit češtinou. Předvolená je angličtina. Pokud ji chceš ve hře ponechat, vyber polštinu. Při aktualizaci češtiny vyber stejný jazyk jako při první instalaci. Jestli už máš češtinu místo angličtiny a chceš ji přesunout, nejdřív obnov původní soubory podle návodu níže.
-5. Spusť hru. Pokud se zobrazí v jiném jazyce, v nastavení hry vyber **Čeština**.
+5. Nech zaškrtnuté **Automaticky přepnout hru do češtiny** a spusť hru. Pokud chceš jazyk přepnout později, v nastavení hry vyber **Čeština**.
 
 ## Po aktualizaci hry
 
@@ -38,6 +38,6 @@ Skript připraví knihovnu AssetsTools.NET z UABEA v8, sestaví nástroj pro úp
 
 Cílovou verzi hry určuje jediný řádek v souboru [game-version.txt](game-version.txt). Při sestavení se verze použije v průvodci instalací, v názvu souboru `.exe` i v jeho vlastnostech. Instalátor načte anglické texty přímo z nainstalované hry a podle klíče doplní české znění z překladového souboru. Nové položky, pro které překlad chybí, tak zůstanou v angličtině i při instalaci přes polštinu.
 
-Po změně překladu v `en-sharedassets0.assets-1857.txt` nebo cílové verze v `game-version.txt` ve větvi `main` sestaví GitHub Actions instalátor a zveřejní ho. Název vydání, popis i Git tag převezmou verzi ze sestaveného instalátoru. Tag obsahuje také číslo revize překladu, například `1.24.0.9-cz.r1`.
+Po změně překladu v `en-sharedassets0.assets-1857.txt` nebo cílové verze v `game-version.txt` ve větvi `main` sestaví GitHub Actions instalátor a zveřejní ho. Název vydání uvádí verzi hry a číslo revize překladu, například `1.24.0.9 r.3`. Tomuto vydání odpovídá Git tag `1.24.0.9-cz.r3`.
 
 [vydani]: https://github.com/Rychleji/Plague-Inc-Evolved-Cestina/releases/latest

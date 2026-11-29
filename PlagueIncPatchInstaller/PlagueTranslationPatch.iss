@@ -1,5 +1,4 @@
-; Temporarily disabled for the installer comparison. Uncomment to restore the switch.
-; #define EnableLanguageSwitch
+#define EnableLanguageSwitch
 
 [Setup]
 AppId={{CBE77F88-A8FA-4C33-8B38-3E4986B7C246}

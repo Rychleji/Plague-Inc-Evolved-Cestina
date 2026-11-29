@@ -2,7 +2,7 @@
     [string] $GameDirectory = "${env:ProgramFiles(x86)}\Steam\steamapps\common\PlagueInc",
     [ValidateSet('pl', 'en')] [string] $Slot = 'pl',
     [string] $Installer,
-    [switch] $ExpectAutomaticSwitch
+    [switch] $ExpectAutomaticSwitch = $true
 )
 
 $ErrorActionPreference = 'Stop'
