@@ -345,7 +345,7 @@
 "Huge economic crisis in %s is significantly reducing its ability to contribute to the Global Cure effort" = "Silná ekonomická krize v %s výrazně snižuje schopnost podílení se na vývoji léku";
 "Huge nuclear explosion in %s has released a vast cloud of radioactive particles, cause unknown but location suggests failure/sabotage of nuclear powerplant containment systems" = "Obrovský jaderný výbuch v zemi %s vypustil masivní oblak radioaktivních částeček, které způsobují neznámo co. Místo výbuchu poukazuje na selhání/sabotáž systému jaderných elektráren";
 "Humanitarian disaster in %s. WHO warn of significant disease risk due to extreme difficulty of clean up operations" = "Humanitární neštěstí v %s. WHO varuje před závažným rizikem onemocnění kvůli obtížnému vyklízení a čištění okolí.";
-"In a normal check-up, a doctor in %s found a new disease which has been named %s. It appears to be mostly harmless but must be investigated further. No other countries have reported this disease" = "V zemi %s byla během běžné lékařské prohlídky objevena nová nákaza s názvem %s. Zdá se být neškodná, ale bude ji třeba více prošetřit. V jiných zemích se zatím neobjevila";
+"In a normal check-up, a doctor in %s found a new disease which has been named %s.  It appears to be mostly harmless but must be investigated further. No other countries have reported this disease" = "V zemi %s byla během běžné lékařské prohlídky objevena nová nákaza s názvem %s. Zdá se být neškodná, ale bude ji třeba více prošetřit. V jiných zemích se zatím neobjevila";
 "In a normal check-up, a doctor in %s found a new disease which has been named %s.  It appears to be mostly harmless but must be investigated further. Other countries are also reporting this disease" = "V zemi %s byla během běžné lékařské prohlídky objevena nová nákaza s názvem %s. Zdá se být neškodná, ale bude ji třeba více prošetřit. Stejnou nákazu ohlásily i další země";
 "In an attempt to slow %s, %s has bombed areas with high infection." = "Za účelem zpomalení nákazy %s, %s bombardovala oblasti s vysokou nákazou.";
 "Insanity! Spalin has been selected to replace the ill President instead of the Vice President!" = "Šílenství! Spalinová byl zvolena jako náhrada nemocného prezidenta, namísto viceprezidenta!";
@@ -415,7 +415,7 @@
 "The Nano-Virus has thrown its replicators into overload, significantly increasing its infectivity for a short time" = "Nanovirus uvrhl své replikátory do přetížení, což na krátkou dobu výrazně zvýšilo jeho infekčnost";
 "The UN announced a new aid initiative for poor countries - making them less vulnerable to disease" = "OSN vyhlásila nový program, který pomůže chudým zemím a budou vůči nákaze méně zranitelné";
 "The World Cup has been canceled due to fears over %s" = "Světový pohár byl zrušen kvůli obavám z nákazy %s";
-"The air transmission upgrade lets %s avoid the new air filters on airplanes and spread between countries again" = "Vylepšení přenosu vzduchem umožňuje nákaze %s projít novými vzdušnými filtry v letadlech, a bude se tak opět moci šířit mezi zeměmi";
+"The air transmission upgrade lets %s avoid the new air filters on airplanes and spread between countries again" = "Díky vylepšení přenosu vzduchem už nové filtry v letadlech nákazu %s nezastaví. Může se tak znovu šířit mezi zeměmi";
 "The cure for %s is 25%% complete" = "Lék proti nákaze %s je z 25 % dokončen";
 "The cure for %s is 50%% complete" = "Lék proti nákaze %s je z 50 % dokončen";
 "The cure for %s is 75%% complete" = "Lék proti nákaze %s je z 75 % dokončen";
@@ -426,7 +426,7 @@
 "The investment bank reported catastrophic losses today due to a technical error in their random number generator" = "Investiční banka dnes zveřejnila katastrofické ztráty kvůli technické chybě v náhodném generátoru čísel";
 "The last healthy person on the planet recently became infected with %s" = "Poslední zdravý člověk na planetě byl nedávno nakažen nákazou %s";
 "The more scary %s becomes by hurting and killing people, the harder humans will try to cure it. Remember this when evolving your disease" = "Čím více bude nákaza %s strašlivější ubližováním či zabíjením lidí, tím rychleji se budou lidé snažit vůči ní najít lék. Pamatuj na to při vývinu své nákazy.";
-"The water transmission upgrade lets %s survive the new cleaning techniques on ships and spread between countries again" = "Vylepšení přenosu vodou umožňuje nákaze %s projít přes nové čistící technologie na lodích, a bude se moci tak opět rozšiřovat mezi zeměmi";
+"The water transmission upgrade lets %s survive the new cleaning techniques on ships and  spread between countries again" = "Díky vylepšení přenosu vodou přežije nákaza %s na palubě i po vyčištění lodi. Lodě ji tak mohou znovu přenášet mezi zeměmi.";
 "The whole world worships %s as their god and master. Efforts to cure the plague have ceased and humanity is entering a dark new future as a slave species" = "Celý svět uctívá %s jako svého mistra a boha. Úsilí vyléčit nákazu přestalo a lidstvo vstupuje do nové temné budoucnosti jako otrocký živočich";
 "The world has survived a devastating plague and will soon eradicate %s forever. Although much of the world is dead, the survivors can rebuild and carry humanity forwards" = "Svět přežil devastující nákazu %s, kterou se brzy podaří navždy vymýtit. I navzdory tomu, že je většina světa mrtvá, budou přeživší moci znovu civilizaci vybudovat a posouvat ji vpřed";
 "The world has survived a devastating plague and will soon eradicate %s forever. Large numbers of people have died and the world is changed forever" = "Svět přežil devastující nákazu %s, kterou se brzy podaří navždy vymýtit. Zemřel velký počet lidí a svět bude navždy poznamenán";
@@ -517,8 +517,8 @@
 "TIP : pop orange DNA bubbles to get DNA points" = "TIP: Klikni na oranžové bubliny a získej body DNA";
 "TIP : pop red INFECT bubbles to get DNA points" = "TIP: Klikni na červené bubliny a získej body DNA";
 "There are no healthy people left in the world" = "Na světě již nejsou žádní zdraví lidé";
-"Upgrade lets airplanes be infected again" = "Vylepšení umožňuje opětovné nakažení letadel";
-"Upgrade lets ships be infected again" = "Vylepšení umožňuje opětovné nakažení lodí";
+"Upgrade lets airplanes be infected again" = "Díky vylepšení se nákaza může znovu šířit leteckou dopravou";
+"Upgrade lets ships be infected again" = "Díky vylepšení se nákaza může znovu šířit lodní dopravou";
 "Walking Dead symptom combo" = "Příznakové kombo „Živí mrtví“";
 "World Cup cancelled" = "Světový pohár zrušen";
 "You have successfully evolved %s" = "Podařilo se ti vyvinout svoji nákazu %s";
@@ -538,9 +538,9 @@
 "Give your plague a minor bonus in all environments" = "Dej své nákaze menší bonus ve všech prostředích";
 "Increase infectivity in your starting country" = "Zvyš nakažlivost v začáteční zemi";
 "Increase the chance of your plague mutating" = "Zvyš pravděpodobnost mutace své nákazy";
-"Increases chance of plague spreading by air" = "Zvyš pravděpodobnost šíření nákazy vzduchem";
+"Increases chance of plague spreading by air" = "Zvyšuje pravděpodobnost, že se nákaza rozšíří leteckou dopravou";
 "Increases chance of plague spreading by land" = "Zvyš pravděpodobnost šíření nákazy po souši";
-"Increases chance of plague spreading by sea" = "Zvyš pravděpodobnost šíření nákazy po moři";
+"Increases chance of plague spreading by sea" = "Zvyšuje pravděpodobnost, že se nákaza rozšíří lodní dopravou";
 "Orange and Red bubbles are automatically popped for you" = "Oranžové a červené bubliny jsou automaticky prasknuty za tebe";
 "Plague more likely to cross a closed land border" = "Nákaza s větší pravděpodobností překročí uzavřený hraniční přechod";
 "Symptom costs don't increase" = "Cena symptomů se nezvyšuje";
@@ -610,7 +610,7 @@
 "Headwear Banned" = "Pokrývky hlavy zakázány";
 "Human Experimentation approved" = "Experimenty na lidech schváleny";
 "Infectious Disease Teams mobilised" = "Týmy proti infekčním nemocím byly povolány";
-"Infectious Disease Teams mobilised" = "Týmy proti infekčním nemocím byly povolány";
+"Infectious Disease Teams  mobilised" = "Týmy proti infekčním nemocím byly povolány";
 "Insane asylums opened" = "Blázince otevřeny";
 "Journalists arrested" = "Novináři zatčeni";
 "Land Borders Closed" = "Hranice zavřeny";
@@ -860,7 +860,7 @@
 "Evolve" = "Vyvinout";
 "Inside a country" = "V zemi";
 "Exit" = "Odejít";
-"Gene Missing\n\nYou can't use this gene yet.\n\nKeep playing to discover it!\nOr you can unlock it now!" = "Chybějící gen\n\nTento gen ještě nemůžeš použít.\n\nHraj a objev ho!\n\Nebo ho odemkni!";
+"Gene Missing\n\nYou can't  use this gene yet.\n\nKeep playing to discover it!\nOr you can unlock it now!" = "Chybějící gen\n\nTento gen ještě nemůžeš použít.\n\nHraj a objev ho!\n\Nebo ho odemkni!";
 "Gene Pool" = "Genový fond";
 "Key research contributors:" = "Klíčové výzkumné práce:";
 "Kill everyone!" = "Všechny zabít!";
@@ -968,8 +968,8 @@
 "Standard" = "Standardní";
 "Start" = "Spustit";
 "The cure for %@ will be available in" = "Lék proti nákaze %@ bude dostupný za";
-"The more infected people a country has, the more likely that someone infected will go to a new country by land, sea or air. Transmission traits can make the disease spread faster." = "Čím více má země nakažených lidí, tím větší je šance, že se v jiné zemi někdo nakazí přes hranice, leteckou dopravou či lodní dopravou. Schopnosti přenosu umožňují nákaze rozšiřovat se rychleji.";
-"The world is detailed and hyper realistic. You should be alert to what is going on and be prepared to adapt to exploit weaknesses or avoid being eradicated." = "Svět je detailní a velmi realistický. Měl bys mít na pozoru, co se ve světě děje a být připraven využít slabin nebo se vyvarovat vyhubení.";
+"The more infected people a country has, the more likely that someone infected will go to a new country by land, sea or air. Transmission traits can make the disease spread faster." = "Čím víc je v zemi nakažených lidí, tím spíš někdo z nich vycestuje do jiné země po souši, lodí nebo letadlem. Vlastnosti přenosu mohou šíření nákazy urychlit.";
+"The world is detailed and hyper realistic. You should be alert to what is going on and be prepared to adapt to exploit weaknesses or  avoid being eradicated." = "Svět je detailní a velmi realistický. Měl bys mít na pozoru, co se ve světě děje a být připraven využít slabin nebo se vyvarovat vyhubení.";
 "Start new game" = "Spustit novou hru";
 "Switch Gene" = "Změna genu";
 "Time" = "Čas";
@@ -1059,9 +1059,9 @@
 "Fluid discharge through sneezing greatly increases infection rates" = "Prskání při kýchání výrazně zvyšuje míru infekce";
 "Fragmented RNA strands causes frequent replication errors when regenerating and an increased chance of mutation" = "Fragmentované řetězce RNA způsobují časté chyby replikace při regeneraci a zvýšené riziko mutace";
 "Gives organism ability to spread through blood-to-blood contact. Increases infectivity, especially in poor regions and mutation chance" = "Dodává organismu schopnost rozšiřovat se při kontaktu s krví. Zvyšuje šanci mutaci a nakažlivost hlavně v chudých regionech";
-"Gives organism ability to survive suspended in air for a long time. Increase infectivity, especially in arid environments and plane transmission" = "Poskytuje schopnost organismu přežít ve vzduchu po dlouhou dobu. Zvyš infekčnost, zejména v suchých prostředích a u letadlové dopravy";
-"Gives organism ability to survive suspended in air for a long time. Increases infectivity, especially in arid environments and plane transmission" = "Poskytuje schopnost organismu přežít ve vzduchu po dlouhou dobu. Zvyš infekčnost, zejména v suchých prostředích a u letadlové dopravy";
-"Gives pathogen ability to travel on dust particles. Increase infectivity, especially in arid environments and plane transmission" = "Poskytuje patogenu schopnost cestovat na prachových částicích. Zvyšuje nakažlivost, zejména v suchém prostředí a při přenosu letadlem";
+"Gives organism ability to survive suspended in air for a long time. Increase infectivity, especially in arid environments and plane transmission" = "Organismus dokáže dlouho přežívat ve vzduchu. Nákaza se tak snáze šíří, zejména v suchých oblastech a po leteckých trasách";
+"Gives organism ability to survive suspended in air for a long time. Increases infectivity, especially in arid environments and plane transmission" = "Organismus dokáže dlouho přežívat ve vzduchu. Nákaza se tak snáze šíří, zejména v suchých oblastech a po leteckých trasách";
+"Gives pathogen ability to travel on dust particles. Increase infectivity, especially in arid environments and plane transmission" = "Patogen se může šířit na částicích prachu. Nákaza se tak snáze šíří, zejména v suchých oblastech a po leteckých trasách";
 "Hack fragments of cure broadcast and disrupt signal, slowing future broadcast" = "Hackne úlomky z léčebného vysílání a naruší signál, čímž zpomalí budoucí vysílání";
 "Hack large segments of cure broadcast and disrupt signal, slowing future broadcast" = "Hackne větší částí léčebného vysílání a naruší signál, čímž zpomalí budoucí vysílání";
 "Hardens plague spores to survive in the air indefinitely. Spores continually released" = "Vyztužení nakažlivých spor, aby přežily ve vzduchu na neurčito. Spory se neustále uvolňují";
@@ -1094,15 +1094,15 @@
 "Neuropathic manipulation causes severe emotional and behavioral abnormalities, increasing infectivity. Can be fatal" = "Neuropatická manipulace způsobuje závažné nenormální chování a projev emocí. Může být smrtelné";
 "Occipital lesions created, causing severe hallucinations. Lack of awareness increases transmission chance as well as risk of injury" = "Léze na týlu způsobují těžké halucinace. Nedostatečná informovanost zvyšuje šanci na přenosu a riziko zranění";
 "Overdose of oxytocin and vasopressin forces host into a permanent state of worship / acceptance - treating the Neurax Worm as an eternal god" = "Předávkování oxytocinem a vazopresinem přivádí hostitele do permanentního stavu uctívání/přijímání, čímž bere neuročerva za věčného boha";
-"Overload Cure Broadcast interceptor to become immune to cure for several weeks. Overload damages interceptor, increasing susceptibility in long run" = "Přetížením přijímače léčebného vysílání se patogen stane po dobu několika týdnů imunním vůči léčbě. Přetížení však poškozuje přijímač, což zvyšuje odolnost v dlouhodobém hledisku";
-"Overload virus replicators for several weeks to significantly boost infectivity. Overload damages replicators, slightly reducing infectivity in long run" = "Přetiž replikátory viru na několik týdnů a výrazně zvyš nakažlivost. Přetížení však poškozuje replikátory, což z dlouhodobého hlediska mírně snižuje nakažlivost";
+"Overload Cure Broadcast interceptor to become immune to cure for several weeks. Overload  damages interceptor, increasing susceptibility in long run" = "Přetížením přijímače léčebného vysílání se patogen stane po dobu několika týdnů imunním vůči léčbě. Přetížení však poškozuje přijímač, což zvyšuje odolnost v dlouhodobém hledisku";
+"Overload virus replicators for several weeks to significantly boost infectivity. Overload  damages replicators, slightly reducing infectivity in long run" = "Přetiž replikátory viru na několik týdnů a výrazně zvyš nakažlivost. Přetížení však poškozuje replikátory, což z dlouhodobého hlediska mírně snižuje nakažlivost";
 "Painful lumps containing pockets of the pathogen. Slight chance of bursting which can spread disease" = "Bolestivé bulky obsahující části patogenu. Malá šance, že prasknou a budou dále chorobu šířit";
 "Parasite becomes more in tune with host, making it less likely to be noticed" = "Parazit je téměř v symbióze s hostitelem, čímž snižuje šanci na zpozorování";
 "Parasite fuses with host DNA, making it less likely to be noticed and more likely to be transmitted" = "Parazit se spojil s hostitelovou DNA, to jej dělá méně dohledatelným a více přenositelným";
 "Parasite infiltrates host brain, making it less likely to be noticed and more likely to be transmitted" = "Parazit napadl hostitelův mozek, pravděpodobně si jej tak nevšimne a bude tak dále více přenášen";
 "Partial hack of Kill Switch source code significantly reduces future cure broadcast effectiveness" = "Částečné hacknutí zdrojového kódu spínače pro zabití razantně snižuje účinnost budoucího vysílání";
 "Pathogen DNA strands reassembled. More work needed to develop a cure" = "Patogenní řetězce DNA se přeskupily. Pro vývoj léku je vyžadováno větší úsilí";
-"Pathogen able to survive in chemically treated water. Increase infectivity, especially in humid environments and ship transmission" = "Patogen dokáže přežít v chemicky upravené vodě. Zvyšuje přenos loděmi a nakažlivost, zejména ve vlhkém prostředí";
+"Pathogen able to survive in chemically treated water. Increase infectivity, especially in humid environments and ship transmission" = "Patogen dokáže přežít v chemicky upravené vodě. Nákaza se tak snáze šíří, zejména ve vlhkých oblastech a po námořních trasách";
 "Pathogen active in digestive tract, causing infection through faeces and potentially lethal dehydration. Poor countries v. vulnerable" = "Patogen aktivní v zažívacím traktu, způsobující infekční stolici a potenciálně smrtící dehydrataci. Chudé země jsou především zranitelné";
 "Pathogen affects multiple organs and tissue types, causing body-wide infections that spread fast and can be fatal" = "Patogen zasahuje více orgánů a typů tkání. Způsobuje infekce po celém těle, které se rychle šíří a mohou být smrtelné";
 "Pathogen avoids cellular breakdown in high temperatures. Increased effectiveness in hot climates" = "Patogen zabraňuje buněčnému rozkladu při vysokých teplotách. Zvýšená účinnost v horkém podnebí";
@@ -1113,8 +1113,8 @@
 "Pathogen becomes resistant to class 1 and 2 antivirals. Increase effectiveness in wealthy countries" = "Patogen se stává odolným vůči antivirotikům 1. a 2. třídy. Zvyšuje se účinnost v bohatých zemích";
 "Pathogen becomes resistant to class 1 and 2 drugs. Increase effectiveness in wealthy countries" = "Patogen se stává odolným vůči lékům 1. a 2. třídy. Zvyšuje se účinnost v bohatých zemích";
 "Pathogen becomes resistant to class 1 and 2 treatments. Increase effectiveness in wealthy countries" = "Patogen se stává odolným vůči léčbám 1. a 2. třídy. Zvyšuje se účinnost v bohatých zemích";
-"Pathogen bypasses air/water filters due to adaptive cellular shell. Increase infectivity, especially in humid & arid climates and plane/ship transmission." = "Patogen se pomocí adaptivním buněčným schránkám umí vyhnout vzduchovým/vodním filtrům. Zvyšuje infekčnost, zejména ve vlhkém a suchém podnebí a v letecké/lodní přepravě.";
-"Pathogen can survive outside the body in fresh, warm water. Increase infectivity, especially in humid environments and ship transmission" = "Patogen dokáže přežít mimo tělo v čerstvé, teplé vodě. Zvyšuje nakažlivost, zejména ve vlhkém prostředí, a zlepšuje přenos lodí";
+"Pathogen bypasses air/water filters due to adaptive cellular shell. Increase infectivity, especially in humid & arid climates and plane/ship transmission." = "Díky přizpůsobivému buněčnému obalu dokáže patogen projít vzduchovými i vodními filtry. Nákaza se tak snáze šíří, zejména ve vlhkém i suchém podnebí a na leteckých i námořních trasách.";
+"Pathogen can survive outside the body in fresh, warm water. Increase infectivity, especially in humid environments and ship transmission" = "Patogen přežívá i mimo tělo v teplé sladké vodě. Nákaza se tak snáze šíří, zejména ve vlhkých oblastech a po námořních trasách";
 "Pathogen destroys motor neurons to cause paralysis. Significantly harder to cure and can be lethal" = "Patogen ničí motorické neurony a způsobuje paralýzu. Je jej značně obtížnější vyléčit a může být smrtící.";
 "Pathogen develops hardened coating - becoming highly weather resistant and extremely comfortable in both hot and cold climates" = "Patogen si vytvoří vyztužený povlak, díky němuž se stává vysoce odolným vůči jakémukoli podnebí, a cítí se tak pohodlně jak v horku, tak v zimě";
 "Pathogen develops resistance to class 3 and 4 antibiotics. Increase effectiveness in wealthy countries" = "Patogen se stává odolným vůči antibiotikům 3. a 4. třídy. Zvyšuje se účinnost v bohatých zemích";
@@ -1142,6 +1142,7 @@
 "Rodents directly susceptible to infection. Increase infectivity, especially in urban regions and mutation" = "Infekcí jsou přímo ohroženi i hlodavci, čímž se zvyšuje nakažlivost zejména v městských oblastech ";
 "Scarring of the lungs causes shortness of breath and extreme coughing. Can be fatal when combined with intense exercise." = "Zjizvení plic způsobuje dušnost a extrémní kašel. Ve spojení s intenzivním cvičením může býti fatální.";
 "Serious fluid build and discharge from the lungs. People in cold climates especially vulnerable" = "Vážná tvorba tekutin a výtok z plic. Zvláště zranitelní jsou lidé v chladném podnebí";
+"Serious fluid buildup and discharge from the lungs. People in cold climates especially vulnerable" = "Vážná tvorba tekutin a výtok z plic. Zvláště zranitelní jsou lidé v chladném podnebí";
 "Severe damage to orbital cortex triggers OCD - forcing host to obsess over a specific worm related task" = "Těžké poškození prefrontální mozkové kůry vyvolává OCD, což nutí hostitele býti posednutým konkrétním úkolem souvisejícím s červy";
 "Surges of Dopamine and Serotonin compel the host to constantly think about the worm and triggers intense rushes of pleasure" = "Vlny dopaminu a serotoninu nutí hostitele neustále myslet na červa a vyvolává přitom intenzivní návaly potěšení";
 "Surges of testosterone and oestrogen hijack host emotions and create desire to spread infection" = "Nápory testosteronu a estrogenu podmaní emoce hostitele a vytvoří touhu po šíření infekce";
@@ -1174,7 +1175,7 @@
 "Worms become a food source for birds, but many survive in the digestive tract, allowing increased transmission" = "Červi jsou ptačí potravou, většina z nich ale v trávícím traktu přežije a mohou se tak dále šířit.";
 "Worms develop a more flexible cell membrane, which allows them to survive at a range of depths" = "Červi mají pružnější buněčnou membránu, díky níž mohou přežívat v různých hloubkách.";
 "Worms develop the ability to breed in the bird's digestive tract, allowing greater distribution and transmission" = "Červi se mohu v trávícím traktu ptáků množit, a tak se nadále více šířit.";
-"Worms drawn to corpses, increasing infectivity when corpses present" = "Mrtvoly přitahují červy, čímž se zvyšuje nakažlivost tam, kde se právě tyto mrtvoly vyskytují";
+"Worms drawn to corpses,  increasing infectivity when corpses present" = "Mrtvoly přitahují červy, čímž se zvyšuje nakažlivost tam, kde se právě tyto mrtvoly vyskytují";
 "Worms undergo feeding frenzy in corpses, significantly increasing infectivity when corpses present" = "Červi podstupují v mrtvolách krmení šílenstvím, což výrazně zvyšuje infekčnost, když jsou mrtvoly přítomny";
 "Abscesses" = "Boláky";
 "Acute Encephalitis" = "Akutní encefalitida";
@@ -1517,7 +1518,7 @@
 "Long Shot" = "Dlouhý záběr";
 "Discover the Projectile Vomiting combo" = "Objev kombo „Projektivní zvracení“";
 "Brainzzzz" = "Mozkyyyy";
-"Discover the Waking Dead combo" = "Objev kombo „Živí mrtví“";
+"Discover the  Waking Dead combo" = "Objev kombo „Živí mrtví“";
 "Brown Streets" = "Hnědé ulice";
 "Uh Oh" = "Jejda";
 "Discover the Oops symptom combo" = "Objev příznakové kombo „Jejda“";
@@ -1550,8 +1551,8 @@
 "%s could be 'miracle cure'" = "%s může být „zázračným lékem“";
 "%s turning people into zombies" = "%s proměňuje živé v „nemrtvé“";
 "%s causing anti-social behaviour" = "%s vyvolává asociální chování";
-"A new virus has been found in %s and has been named %s. It appears to trigger extreme anti-social behaviour. No other countries have reported this disease" = "%s hlásí nový virus s názvem %s. Příznakem je silné, až extrémně asociální chování. Žádná jiná země výskyt této nákazy nepozoruje";
-"A new virus has been found in %s and has been named %s. It appears to trigger extreme anti-social behaviour. Other countries are also reporting this disease" = "%s hlásí nový virus s názvem %s. Příznakem je silné, až extrémně asociální chování. Tuto nákazu rovněž zaznamenaly i další země";
+"A new virus has been found in %s and has been named %s.  It appears to trigger extreme anti-social behaviour. No other countries have reported this disease" = "%s hlásí nový virus s názvem %s. Příznakem je silné, až extrémně asociální chování. Žádná jiná země výskyt této nákazy nepozoruje";
+"A new virus has been found in %s and has been named %s.  It appears to trigger extreme anti-social behaviour. Other countries are also reporting this disease" = "%s hlásí nový virus s názvem %s. Příznakem je silné, až extrémně asociální chování. Tuto nákazu rovněž zaznamenaly i další země";
 "The government in %s tells citizens to remain calm and promises to research strange anti-social behavior" = "Vláda v %s vyzývá obyvatele ke klidu a slibuje, že bude zkoumat příčinu podivného asociálního chování.";
 "Authorities can't protect from %s" = "Úřady nejsou schopny chránit obyvatele před %s";
 "Woman survives devastating industrial accident" = "Žena přežila ničivou průmyslovou nehodu";
@@ -1693,12 +1694,12 @@
 "Virus can replicate in stomach and intestine, increasing infectiousness through faeces and vomit" = "Virus se dokáže rozmnožovat v žaludku a ve střevech, čímž zvyšuje nakažlivost přes stolici a zvratky";
 "Urogenital Expansion" = "Urogenitální Expanze";
 "Virus can replicate in kidneys and urinary tract, increasing infectiousness through urine and other bodily fluids" = "Virus se dokáže rozmnožovat v ledvinách a močových cestách, čímž zvyšuje nakažlivost přes moč a jiné tělní tekutiny";
-"Virus can survive outside the body in fresh, warm water. Increase infectivity, especially in humid environments and ship transmission" = "Virus dokáže přežít mimo tělo v čerstvé, teplé vodě, čímž zvyšuje nakažlivost, hlavně ve vlhkém prostředí a přenosem lodí";
-"Virus able to survive in chemically treated water. Increase infectivity, especially in humid environments and ship transmission" = "Virus dokáže přežít v chemicky ošetřené vodě, čímž zvyšuje nakažlivost, hlavně ve vlhkém prostředí a přenosem lodí";
+"Virus can survive outside the body in fresh, warm water. Increase infectivity, especially in humid environments and ship transmission" = "Virus přežívá i mimo tělo v teplé sladké vodě. Nákaza se tak snáze šíří, zejména ve vlhkých oblastech a po námořních trasách";
+"Virus able to survive in chemically treated water. Increase infectivity, especially in humid environments and ship transmission" = "Virus dokáže přežít v chemicky upravené vodě. Nákaza se tak snáze šíří, zejména ve vlhkých oblastech a po námořních trasách";
 "Virus enters the circulatory system, blood is now a transmission vector. Poor countries particularly vulnerable" = "Virus vniká do oběhového systému, krev se nyní stává způsobem přenosu. Zejména chudé země jsou ohrožené.";
 "Virus can replicate directly in the blood stream, significantly increasing infectivity. Poor countries particularly vulnerable" = "Virus se dokáže rozmnožovat přímo v krevním oběhu, čímž výrazně zvyšuje nakažlivost. Zejména chudé země jsou ohrožené";
-"Virus bypasses alveolar macrophages in lungs to enter bloodstream. Increase infectivity, especially in arid environments and plane transmission" = "Virus se dokáže v plicích vyhýbat alveolárním makrofágům, aby se mohl dostat do krevního oběhu, čímž zvyšuje nakažlivost, hlavně ve vlhkém prostředí a přenosem letadly";
-"Virus can travel on dust particles. Increases infectivity, especially in arid environments and plane transmission" = "Virus dokáže cestovat na částečkách prachu, čímž zvyšuje nakažlivost, hlavně ve vlhkém prostředí a přenosem letadly";
+"Virus bypasses alveolar macrophages in lungs to enter bloodstream. Increase infectivity, especially in arid environments and plane transmission" = "Virus se dokáže v plicích vyhýbat alveolárním makrofágům, aby se mohl dostat do krevního oběhu. Nákaza se tak snáze šíří, zejména v suchých oblastech a po leteckých trasách";
+"Virus can travel on dust particles. Increases infectivity, especially in arid environments and plane transmission" = "Virus se může šířit na částicích prachu. Nákaza se tak snáze šíří, zejména v suchých oblastech a po leteckých trasách";
 "Virus replicates rapidly in aerosoled brain matter. Significantly increases risk of infection if interacting with zombie brains" = "Virus se rapidně vytváří v aerosolové substanci mozku. Výrázně se zvyšuje pravděpodobnost infekce, pracuje-li se s mozky nemrtvých.";
 "Autolytic Delay" = "Autolytické Zpoždění";
 "Virus slows release of digestive enzymes from cells' lysosomes - slowing decomposition of corpse" = "Virus zpomaluje uvolňování trávicích enzymů z lyzozomů buněk, čímž se zpomaluje rozklad mrtvoly.";
@@ -2304,9 +2305,9 @@
 "Flat red spots start in the mouth then spread to the rest of the body. Slight increase in infectivity" = "Ploché červené skvrny začínají v ústech a poté se šíří do zbytku těla. Mírné zvýšení infekčnosti";
 "Lesions on the limbs and face become raised and sores break open in the mouth, significantly increasing infectivity" = "Léze na končetinách a obličeji se zvedají a v ústech se otevírají boláky, což významně zvyšuje infekčnost";
 "Droplets 1" = "Kapénky 1";
-"Pathogen suspended in expelled liquid particles from victim. Increase infectivity, especially on planes" = "Patogen suspendovaný ve vypuzených kapénkách oběti. Zvyšuje nakažlivost, zejména na letadlech";
+"Pathogen suspended in expelled liquid particles from victim. Increase infectivity, especially on planes" = "Patogen suspendovaný ve vypuzených kapénkách oběti. Zvyšuje nakažlivost, zejména v letadlech";
 "Droplets 2" = "Kapénky 2";
-"Pathogen accelerates replication whilst in expelled droplets. Increase infectivity, especially on planes" = "Patogen zrychluje replikaci ve vypuzených kapénkách. Zvyšuje nakažlivost, zejména na letadlech";
+"Pathogen accelerates replication whilst in expelled droplets. Increase infectivity, especially on planes" = "Patogen zrychluje replikaci ve vypuzených kapénkách. Zvyšuje nakažlivost, zejména v letadlech";
 "Droplets 3" = "Kapénky 3";
 "Pathogen able to survive for longer in expelled droplets. Increase infectivity, especially on planes" = "Patogen dokáže déle přežít ve vypuzených kapénkách. Zvyšuje nakažlivost, zejména v letadlech";
 "Fomites 1" = "Fomity 1";
@@ -2645,7 +2646,7 @@
 "Nipah Virus" = "Virus Nipah";
 "A new strain of the Nipah Virus that spreads harmlessly through bats, with the potential to spread to humans." = "Nový kmen viru Nipah, který se neškodně šíří prostřednictvím netopýrů a může se rozšířit i na člověka.";
 "Cedar Traits" = "Rysy viru Cedar";
-"Pathogen develops traits of the benign Cedar Virus. Allows virus to survive away from a host, but more likely to be cured." = "Patogen vykazuje znaky benigního viru Cedar. Umožňuje viru přežít mimo hostitele, ale je pravděpodobnější, že bude vyléčen.";
+"Pathogen develops traits of the benign Cedar Virus.  Allows virus to survive away from a host, but more likely to be cured." = "Patogen vykazuje znaky benigního viru Cedar. Umožňuje viru přežít mimo hostitele, ale je pravděpodobnější, že bude vyléčen.";
 "Encephalitic Shift" = "Encefalitický posun";
 "Gain ability to cause severe neurological symptoms." = "Získej schopnost vyvolávat závažné neurologické příznaky.";
 "Respiratory Shift" = "Respirační posun";
@@ -2709,7 +2710,7 @@
 "Score 3 biohazards in the Frozen Virus scenario" = "Získej 3 biohazardy ve scénáři Zmrazený virus";
 "Complete Artificial Organs" = "Dokonči scénář Umělé orgány";
 "Score 3 biohazards in the Artificial Organs scenario" = "Získej 3 biohazardy ve scénáři Umělé orgány";
-"Complete Unknown Origin" = "Dokonči scénář Neznámý původ";
+"Complete  Unknown Origin" = "Dokonči scénář Neznámý původ";
 "Score 3 biohazards in the Unknown Origin scenario" = "Získej 3 biohazardy ve scénáři Neznámý původ";
 "Call PETA" = "Zavolejte PETA";
 "Make a celebrity cry" = "Rozbreč celebritu";
@@ -3282,7 +3283,7 @@
 "Wellington Worm" = "Wellingtonský červ";
 "Gold Digger" = "Zlatokopka";
 "Stocking Filler" = "Plnič Punčoch";
-"Worms make themselves look cute and cuddly, before going to sleep in toy shops. Increases infectivity, especially in rich countries" = "Červi se před spaním v hračkářství tváří roztomile a přítulně. Zvyšuje nakažlivost, zejména v bohatých zemích.";
+"Worms make themselves look cute and cuddly, before going to sleep in toy shops. Increases infectivity, especially  in rich countries" = "Červi se před spaním v hračkářství tváří roztomile a přítulně. Zvyšuje nakažlivost, zejména v bohatých zemích.";
 "Radio Worm" = "Rádiový červ";
 "Glow Worms" = "Žhnoucí červi";
 "Wild Side" = "Divoká strana";
@@ -3331,18 +3332,18 @@
 "Teleportation" = "Teleportace";
 "Welcome to the Teleportation scenario" = "Vítej ve scénáři „Teleportace“";
 "New 'happiness' disease spotted in %s" = "Nová „nákaza štěstí“ objevena v zemi %s";
-"An anti-fun team in %s has found a new disease which has been named %s. It appears to be making people happier and is a threat to society. No other countries have reported this disease" = "Team anti-zábava v %s našel novou nákazu, která se jmenuje %s. Vypadá, že se snaží udělat lidí šťastnější a je to hrozba pro společnost. Žádné další země totu nákazu nezaznamenaly";
+"An anti-fun team in %s has found a new disease which has been named %s.  It appears to be making people happier and is a threat to society. No other countries have reported this disease" = "Team anti-zábava v %s našel novou nákazu, která se jmenuje %s. Vypadá, že se snaží udělat lidí šťastnější a je to hrozba pro společnost. Žádné další země totu nákazu nezaznamenaly";
 "New 'happiness' disease spreading" = "Rozšiřuje se nová „nákaza štěstí“";
-"An anti-fun team in %s has found a new disease which has been named %s. It appears to be making people happier and is a threat to society. Other countries are also reporting this disease" = "Team anti-zábava v %s našel novou nákazu, která se jmenuje %s. Vypadá, že se snaží udělat lidí šťastnější a je to hrozba pro společnost. Další země tuto nákazu taky zaznamenávají";
-"An anti-fun team in %s has identified a new disease which has been named %s. It is making people happy and is a threat to society. Other countries are also reporting this disease" = "Team anti-zábava v %s identifikoval novou nákazu, která se jmenuje %s. Dělá lidi šťastnější a je to hrozba pro společnost. Další země tuto nákazu taky zaznamenávají";
-"An anti-fun team in %s has identified a new disease which has been named %s. It is making people happy and is a threat to society. No other countries are reporting this disease" = "Team anti-zábava v %s identifikoval novou nákazu, která se jmenuje %s. Dělá lidi šťastnější a je to hrozba pro společnost. Žádné další země tuto nákazu nezaznamenaly";
+"An anti-fun team in %s has found a new disease which has been named %s.  It appears to be making people happier and is a threat to society. Other countries are also reporting this disease" = "Team anti-zábava v %s našel novou nákazu, která se jmenuje %s. Vypadá, že se snaží udělat lidí šťastnější a je to hrozba pro společnost. Další země tuto nákazu taky zaznamenávají";
+"An anti-fun team in %s has identified a new disease which has been named %s.  It is making people happy and is a threat to society. Other countries are also reporting this disease" = "Team anti-zábava v %s identifikoval novou nákazu, která se jmenuje %s. Dělá lidi šťastnější a je to hrozba pro společnost. Další země tuto nákazu taky zaznamenávají";
+"An anti-fun team in %s has identified a new disease which has been named %s.  It is making people happy and is a threat to society. No other countries are reporting this disease" = "Team anti-zábava v %s identifikoval novou nákazu, která se jmenuje %s. Dělá lidi šťastnější a je to hrozba pro společnost. Žádné další země tuto nákazu nezaznamenaly";
 "Anti-fun teams are holding a %s awareness day to raise the profile of this disease and encourage development of a cure" = "Týmy bojující proti zábavě pořádají den informovanosti o %s, aby zvýšily povědomí o této nemoci a podpořily vývoj léku.";
 "%s becoming happy" = "%s se stává šťastný";
 "Normal life in %s is becoming much happier. Some people are saying that %s shouldn't be cured." = "Normální život v %s se stává mnohem šťastnějším. Někteří lidé říkají, že %s by se nemělo léčit.";
 "%s overwhelmed with joy" = "%s překypuje radostí";
 "%s has been overwhelmed with joy and happiness due to %s. No cure research is happening." = "%s byl díky %s zaplaven radostí a štěstím. Žádný výzkum léků neprobíhá.";
 "Portals make infinite cake possible" = "Portály umožňují nekonečný dort";
-"Surprise discovery linked to portal technology allows Governments to produce infinite amounts of cake. Starvation is a thing of the past!" = "Překvapivý objev spojený s portálovou technologií umožňuje vládám vyrábět nekonečné množství koláčů. Hladovění je minulostí!";
+"Surprise discovery linked to portal technology allows  Governments to produce infinite amounts of cake. Starvation is a thing of the past!" = "Překvapivý objev spojený s portálovou technologií umožňuje vládám vyrábět nekonečné množství koláčů. Hladovění je minulostí!";
 "XmL_3rr0R//?$-the.cake.is.a.lie.!&...5HutD0Wn" = "XmL_3rr0R//?$-the.cake.is.a.lie.!&...5HutD0Wn";
 "Evil governments have won the fight against happiness and will soon eradicate %s forever, returning the world to darkness and misery..." = "Zlé vlády zvítězily v boji proti štěstí a brzy %s navždy všechny vyhladí a vrátí svět do temnoty a bídy...";
 "%s brings joy to the world" = "%s přináší radost světu";
@@ -3711,7 +3712,7 @@
 "Empty Slot" = "Prázdný slot";
 "Press here to search for new scenarios!" = "Press here to search for new scenarios!";
 "We are still looking at ways to develop a 'Scenario Creator'. Hit send on the email to register your interest - no need to change this text. The more people that hit send, the more likely we are to bring this out!" = "We are still looking at ways to develop a 'Scenario Creator'. Hit send on the email to register your interest - no need to change this text. The more people that hit send, the more likely we are to bring this out!";
-"Are you sure you want to delete this scenario?\n\nYou have reached your daily download limit. You will be able to download another scenario in %d hour(s)." = "Are you sure you want to delete this scenario?\n\nYou have reached your daily download limit. You will be able to download another scenario in %d hour(s).";
+"Are you sure you want to delete this scenario?\n\nYou have reached your daily download limit.  You will be able to download another scenario in %d hour(s)." = "Are you sure you want to delete this scenario?\n\nYou have reached your daily download limit. You will be able to download another scenario in %d hour(s).";
 "Are you sure you want to delete this scenario? You will have to re-download it if you want to play it again." = "Are you sure you want to delete this scenario? You will have to re-download it if you want to play it again.";
 "Two save slots and 5 downloads per day (total)" = "Two save slots and 5 downloads per day (total)";
 "8 save slots and unlimited downloads per day (total)" = "8 save slots and unlimited downloads per day (total)";
@@ -4110,7 +4111,7 @@
 "Therianthropy" = "Theriantropie";
 "Vampire gains ability to temporarily mutate into a vast, winged bat-like creature. Allows travel to nearby countries" = "Upír získává schopnost dočasně se převtělit do velkého stvoření, podobnému netopýrovi. Umožňuje cestování mezi nedalekými zeměmi";
 "Travel Speed 1" = "Rychlost cestování 1";
-"Vampire doubles the size of their wing span when in bat form - increasing flight distance and speed" = "Upír má ve formě netopýra zdvojnásobenou velikost rozpětí křídel, což navyšuje vzdálenost cestování a jeho rychlost.";
+"Vampire doubles the size of their wing span when in bat form  - increasing flight distance and speed" = "Upír má ve formě netopýra zdvojnásobenou velikost rozpětí křídel, což navyšuje vzdálenost cestování a jeho rychlost.";
 "Travel Speed 2" = "Rychlost cestování 2";
 "Vampire increases muscle mass in bat form - further increasing flight distance and speed" = "Upír má ve formě netopýra zvýšenou svalovou hmotu, což navyšuje vzdálenost cestování a jeho rychlost";
 "Blood Thirst" = "Touha po krvi";
@@ -4186,22 +4187,17 @@
 "Mutations in the endocrine system cause parts of skin to harden and calcify. Lethal over time" = "Mutace v endokrinním systému způsobují tvrdnutí a kalcifikaci částí kůže. Časem smrtelné";
 "Adenoma triggers mutated growth hormones which trigger bone growth in the skull. Highly lethal" = "Adenom vyvolává zmutované růstové hormony, které způsobují růst kostí v lebce. Vysoce smrtelný";
 "Infected have overwhelming compulsion to consume their own bodies - extremely lethal" = "Nakažení mají nepřekonatelné nutkání konzumovat vlastní těla – extrémně smrtelné.";
-"Gives pathogen ability to travel on dust particles. Increase infectivity, especially for plane transmission" = "Poskytuje patogenu schopnost cestovat na prachových částicích. Zvyšuje nakažlivost, zejména u letadlového přenosu";
-"Gives organism ability to survive suspended in air for a long time. Increase infectivity, especially for plane transmission" = "Poskytuje organismu schopnost přežít ve vzduchu po dlouhou dobu. Zvyšuje nakažlivost, zejména u letadlového přenosu";
+"Gives pathogen ability to travel on dust particles. Increase infectivity, especially for plane transmission" = "Patogen se může šířit na částicích prachu. Nákaza se tak snáze šíří, zejména po leteckých trasách";
 "Pathogen able to spread through bat urine, especially via fruit. Increases infectivity, land transmission and mutation." = "Patogen se šíří přes netopýří moč, zejména prostřednictvím ovoce. Zvyšuje infekčnost, přenos půdy a mutace.";
 "Pathogen causes bats to become restless in current habitats and search for new ones. Increases infectivity, land transmission and mutation." = "Patogen způsobuje, že netopýři jsou v současných stanovištích neklidní a hledají nová. Zvyšuje infekčnost, přenos půdy a mutace.";
 "Pathogen causes bats to mob and attack humans at night. Increases infectivity, land transmission and mutation" = "Patogen způsobuje, že se netopýři v noci shlukují a útočí na lidi. Zvyšuje se infekčnost, přenos na zemi a mutaci.";
 "Wolf 1" = "Vlk 1";
 "Wolves susceptible to infection. Increase infectivity, especially in rural regions and mutation" = "Vlci náchylní k infekci. Zvýšení infekčnosti, zejména ve venkovských oblastech a mutace";
 "Wolf 2" = "Vlk 2";
-"Infected wolves become rabid and travel great distances. Increase infectivity, especially in rural regions and mutation" = "Nakažení vlci se stávají vzteklými a cestují na velké vzdálenosti. Zvýšení nakažlivosti, zejména ve venkovských oblastech a mutace";
+"Infected wolves become rabid and travel great distances.  Increase infectivity, especially in rural regions and mutation" = "Nakažení vlci se stávají vzteklými a cestují na velké vzdálenosti. Zvýšení nakažlivosti, zejména ve venkovských oblastech a mutace";
 "Dog 1" = "Pes 1";
 "Dog 2" = "Pes 2";
 "Infected dogs become rabid and turn on their owners. Significantly increases infectivity, particularly in urban areas, and likelihood of mutation." = "Napadení psi se stanou vzteklí a útočí na své majitele. Výrazně zvyšuje infekčnost, zejména v městských oblastech, a zvýší se pravděpodobnost mutace.";
-"Pathogen can survive outside the body in fresh, warm water. Increase infectivity, especially for ship transmission" = "Patogen dokáže přežít mimo tělo v teplé vodě. Zvyšuje nakažlivost, zejména pro lodní přenos";
-"Pathogen able to survive in chemically treated water. Increase infectivity, especially for ship transmission" = "Patogen schopný přežít v chemicky ošetřené vodě. Zvýšit infekčnost, zejména pro přenos lodí";
-"Pathogen suspended in expelled liquid particles from victim. Increases infectivity, especially in humid environments" = "Patogen suspendován v vyloučených kapalných částicích z oběti. Zvyšuje infekčnost, zejména ve vlhkém prostředí";
-"Pathogen accelerates replication whilst in expelled droplets. Increases infectivity, especially in humid environments" = "Patogen urychluje replikaci ve vyloučených kapkách. Zvyšuje infekčnost, zejména ve vlhkém prostředí";
 "Pathogen survives outside the body, transmitted via external objects. Increases infectivity, especially in arid environments" = "Patogen přežívá mimo tělo, přenáší se prostřednictvím vnějších předmětů. Zvyšuje se infekčnost, zejména v suchém prostředí.";
 "Pathogen able to survive on increased variety of surfaces. Increases infectivity, especially in arid environments" = "Patogen schopný přežívat na různých površích. Zvyšuje infekčnost, zejména v suchém prostředí.";
 "Healthy Eater" = "Zdravý Jedlík";
@@ -4213,7 +4209,7 @@
 "Berserker" = "Berserk";
 "Vampire Blood Rage ability kills more people" = "Upírská schopnost Krvežíznivý hněv zabíjí více lidí";
 "Harvester" = "Kombajn";
-"Vampire gets more DNA when consuming people using Blood RageÂ " = "Upír získává více bodů DNA při požírání lidí během Krvežíznivého hněvu";
+"Vampire gets more DNA when consuming people using Blood RageÂ " = "Upír získává více bodů DNA při požírání lidí během Krvežíznivého hněvu";
 "Bat Bolt" = "Netopýří šipka";
 "Vampire Flight range increases" = "Dosah letu upíra se zvyšuje";
 "Budget Bat" = "Levný netopýr";
@@ -4599,11 +4595,11 @@
 "Plant Dissemination" = "Šíření rostlinami";
 "Adjustments to protein folding give Prion the ability to infect plant life. Unlocks new transmissions" = "Úpravy ve skládání bílkovin umožňují prionům infikovat rostliny. Odemyká nové přenosy";
 "Hermetic Storage Resilience" = "Odolnost vůči zavakuování";
-"Minor protein alterations raise chance of pathogen remaining active via long haul food supply chains. Increases ship and plane transmission" = "Drobné změny bílkovin zvyšují pravděpodobnost, že patogen zůstane aktivní v dlouhých potravinových řetězcích. Zvyšuje přenos z lodí a letadel";
+"Minor protein alterations raise chance of pathogen remaining active via long haul food supply chains. Increases ship and plane transmission" = "Drobné změny bílkovin zvyšují pravděpodobnost, že patogen zůstane aktivní v dlouhých potravinových řetězcích. Nákaza se snáze šíří leteckou a lodní dopravou";
 "Frozen Storage Resilience" = "Odolnost vůči zamražení";
-"Cell-adapted shifts in protein structure lets pathogen thrive over long food supply chains. Increases ship and plane transmission" = "Změny ve struktuře bílkovin přizpůsobené buňkám umožňují patogenu prosperovat v dlouhých potravinových řetězcích. Zvyšuje přenos lodí a letadly";
+"Cell-adapted shifts in protein structure lets pathogen thrive over long food supply chains. Increases ship and plane transmission" = "Změny ve struktuře bílkovin přizpůsobené buňkám umožňují patogenu prosperovat v dlouhých potravinových řetězcích. Nákaza se snáze šíří leteckou a lodní dopravou";
 "Preservative Storage Resilience" = "Odolnost vůči konzervaci";
-"Significant amino acid variances trigger rapid pathogen development when refrigerated. Increases ship and plane transmission" = "Výrazné rozdíly v aminokyselinách vyvolávají rychlý rozvoj patogenů při chlazení. Zvyšuje přenos z lodí a letadel";
+"Significant amino acid variances trigger rapid pathogen development when refrigerated. Increases ship and plane transmission" = "Výrazné rozdíly v aminokyselinách vyvolávají rychlý rozvoj patogenů při chlazení. Nákaza se snáze šíří leteckou a lodní dopravou";
 "Ataxia" = "Ataxie";
 "Cerebellum becomes vulnerable to infection, impairing victims' coordination, balance and speech" = "Mozeček se stává náchylným k nakažení, čímž poškozuje koordinaci, rovnováhu a řeč oběti";
 "Pins and Needles" = "Špendlíky a jehly";
@@ -4693,7 +4689,7 @@
 "Two months to go!" = "Zbývají dva měsíce!";
 "Just a matter of weeks to make %s as popular as possible!" = "Je jen otázkou několika týdnů, aby se %s stala co nejpopulárnější!";
 "%s sales disappoint" = "%s prodeje jsou zklamáním";
-"Oh dear. Your investors consider your %s game with %s to be a failure and refuse to back future projects." = "Ale ne. Tvoji investoři považují tvou hru %s s %s za neúspěch a odmítají podpořit další projekty.";
+"Oh dear.  Your investors consider your %s game with %s to be a failure and refuse to back future projects." = "Ale ne. Tvoji investoři považují tvou hru %s s %s za neúspěch a odmítají podpořit další projekty.";
 "%s a hit!" = "%s je hit!";
 "Congratulations! %s sold well - players liked your %s game with %s! There's still room for improvement though." = "Gratulujeme! Hra %s se dobře prodávala a hráčům se líbila tvoje hra %s s %s! Stále je však co zlepšovat.";
 "%s smashes sales records" = "%s trhá prodejní rekordy";
@@ -5067,7 +5063,7 @@
 "Concern over %s" = "Obavy ohledně %s";
 "Fact Checking agencies in %s are urged to take action against a new piece of misinformation that is spreading quickly." = "Agentury pro kontrolu faktů v %s jsou vyzývány, aby zakročily proti nové dezinformaci, která se rychle šíří.";
 "TIP : Adaptability tab fights Fact Checkers" = "TIP: Karta s přizpůsobivostí bojuje vůči ověřovačům faktů";
-"Fund traits in the Adaptability tab to slow down Fact Checkers and stop them disproving %s." = "Financuj vlastnosti na kartě Přizpůsobivost, abys zpomalil kontrolory faktů a zabránil jim vyvracet %s.";
+"Fund traits in the Adaptability tab to slow down Fact Checkers and stop them disproving %s." = "Financuj vlastnosti na kartě Přizpůsobivost, abys zpomalil kontrolory faktů a zabránil jim vyvracet %s.";
 "Virality increases" = "Viralita se zvyšuje";
 "Plausibility increases" = "Zvýšení věrohodnosti";
 "Community increases" = "Komunita se zvyšuje";
@@ -5839,9 +5835,9 @@
 "High infection rates have been uncovered in Brazil" = "V Brazílii byla objevena vysoká čísla nakažených";
 "Let's slow the infection" = "Pojďme nákazu zpomalit";
 "Infected by unknown origin" = "Nakažení neznámého původu";
-"Infected by plane from %s" = "Nakažení letadlem ze země %s";
+"Infected by plane from %s" = "Nákaza sem byla zavlečena letecky ze země %s.";
 "Infected by land from %s" = "Nakažení přes hranice se zemí %s";
-"Infected by boat from %s" = "Nakažení lodí ze země %s";
+"Infected by boat from %s" = "Nákaza sem byla zavlečena lodí ze země %s.";
 "New disease detected" = "Byla objevena nová nákaza";
 "Infected by fungal spore from %s" = "Nakažena plísňovým výtrusem ze země %s";
 "Let’s start tracking the outbreak" = "Začněme trasovat rozšíření nákazy";
@@ -5869,7 +5865,7 @@
 "Let's deal with the Non-Compliance" = "Pojďme se vypořádat s mírou nedodržování nařízení";
 "Here is the Fatality rate (officially - the Infection Fatality rate). This shows the chance of dying." = "Toto je míra úmrtnosti (oficiálně hrubá míra smrtelnosti). Zobrazuje pravděpodobnost úmrtí.";
 "High infection rates overwhelm hospitals and increase this" = "Vysoká míra nakažení přeplní nemocnice a zvýší toto číslo";
-"If you run out of Authority, you will be shutdown and lose the game" = "Pokud nebudeš mít žádnou autoritu, budeš svržen a hru prohráváš";
+"If you run out of Authority,  you will be shutdown and lose the game" = "Pokud nebudeš mít žádnou autoritu, budeš svržen a hru prohráváš";
 "Let's find out why your Authority is falling" = "Pojďme zjistit, proč tvá autorita klesá";
 "Most common disease. Well understood and easy to detect" = "Nejběžnější nákaza. Dobře chápána a lehce detekovatelná";
 "Vaccine Research" = "Výzkum očkovací látky";
@@ -5943,9 +5939,9 @@
 "Land Border Screening" = "Screening na hraničních přechodech";
 "Implement targeted travel restrictions and screen arrivals at land borders for disease. \nSignificantly reduce Land Transmission" = "Zaveď cílená cestovní omezení a povinný screening cestujících na hraničních přechodech za účelem nalezení nákazy. \nVýrazně snižuje přenos mezi zeměmi";
 "Airport Screening" = "Screening na letištích";
-"Implement targeted travel restrictions and screen arrivals at airports for disease. \nSignificantly reduce air Transmission" = "Zaveď cílená cestovní omezení a povinný screening cestujících na letištích za účelem nalezení nákazy. \nVýrazně snižuje přenos vzduchem";
+"Implement targeted travel restrictions and screen arrivals at airports for disease. \nSignificantly reduce air Transmission" = "Zaveď cílená cestovní omezení a zdravotní kontroly cestujících při příletu.\nVýrazně to omezuje šíření nákazy leteckou dopravou";
 "Port Screening" = "Screening v přístavech";
-"Implement targeted travel restrictions and screen arrivals at ports for disease. \nSignificantly reduce Sea Transmission" = "Zaveď cílená cestovní omezení a povinný screening cestujících v přístavech za účelem nalezení nákazy. \nVýrazně snižuje přenos přes moře";
+"Implement targeted travel restrictions and screen arrivals at ports for disease. \nSignificantly reduce Sea Transmission" = "Zaveď cílená cestovní omezení a zdravotní kontroly cestujících při příjezdu do přístavu.\nVýrazně to omezuje šíření nákazy lodní dopravou";
 "Contact Tracing 1" = "Trasování kontaktů 1";
 "Set up Test and Trace departments to identify symptomatic people and notify their contacts.\nOnce established, significantly reduce infections in small outbreaks" = "Zřiď testovací a trasovací oddělení pro identifikování lidí s příznaky a upozorňování jejich kontaktů.\nVýrazně sníží míru nakažení při malých rozšířeních nákazy, jakmile bude zřízeno";
 "Contact Tracing 2" = "Trasování kontaktů 2";
@@ -6247,9 +6243,9 @@
 "Use intravenous fluids and rehydration therapy to maintain properly homeostasis.\nSignificantly reduce Fatality rate" = "Použij nitrožilní tekutiny a rehydratační terapii k zachování správné homeostázi.\nVýrazně snižuje míru úmrtnosti";
 "Advanced Antibiotics" = "Pokročilá antibiotika";
 "Airport Controller" = "Kontrolor letišť";
-"Reduces chance of disease spreading by air" = "Sniž pravděpodobnost přenosu nákazy přes vzduch";
+"Reduces chance of disease spreading by air" = "Snižuje pravděpodobnost, že se nákaza rozšíří leteckou dopravou";
 "Port Controller" = "Kontrolor přístavů";
-"Reduces chance of disease spreading by sea" = "Sniž pravděpodobnost přenosu nákazy přes moře";
+"Reduces chance of disease spreading by sea" = "Snižuje pravděpodobnost, že se nákaza rozšíří lodní dopravou";
 "Land Border Controller" = "Kontrolor hraničních přechodů";
 "Reduces chance of disease spreading by land" = "Sniž pravděpodobnost přenosu nákazy přes půdu";
 "Molecular Biologist" = "Molekulární biolog";
@@ -6314,7 +6310,7 @@
 "Fungal Blooms" = "Houbové výkvěty";
 "Fungal colonies slowly fill the air with hardened spores - increasing infection rate. Fungus prefers humid over arid climates" = "Kolonie hub pomalu plní vzduch ztvrdlými sporami, čímž se zvyšuje míra infekce. Houby dávají přednost vlhkému klimatu před suchým.";
 "Fungal Spores" = "Plísňové spory";
-"Bursts of plague spores are occasionally released to infect new countries. Fungus struggles to survive on boats and planes" = "Příležitostně se uvolňují výtrusy moru, které infikují nové země. Houby se snaží přežít na lodích a v letadlech";
+"Bursts of plague spores are occasionally released to infect new countries. Fungus struggles to survive on boats and planes" = "Plíseň čas od času uvolní oblak spor, který může zanést nákazu do další země. Na lodích a v letadlech však plíseň přežívá jen obtížně.";
 "Pathogen destroys motor neurons to cause paralysis. Can be lethal" = "Patogen ničí motorické neurony a způsobuje ochrnutí. Může být smrtelné";
 "Long Incubation" = "Dlouhá inkubace";
 "Very slow disease progression, takes a long time before recovery or death" = "Velmi zdlouhavý postup nákazy, čímž prodlužuje dobu mezi uzdravením či smrtí";
@@ -6434,9 +6430,9 @@
 "Starting infectivity of the disease." = "Počáteční nakažlivost nákazy.";
 "Starting Lethality" = "Počáteční nebezpečnost";
 "Starting lethality of the disease." = "Počáteční nebezpečnost nákazy.";
-"Air Transmission Rate" = "Míra přenosu vzduchem";
-"Sea Transmission Rate" = "Míra přenosu vodou";
-"Land Transmission Rate" = "Míra přenosu půdou";
+"Air Transmission Rate" = "Míra šíření leteckou dopravou";
+"Sea Transmission Rate" = "Míra šíření lodní dopravou";
+"Land Transmission Rate" = "Míra šíření po souši";
 "Hot Country Effectiveness" = "Účinnost v horkých zemích";
 "Humid Country Effectiveness" = "Účinnost v zemích s vlhkým podnebím";
 "Arid Country Effectiveness" = "Účinnost v zemích se suchým podnebím";
@@ -6499,9 +6495,9 @@
 "Effectiveness of disease in Cold countries." = "Účinnost nákazy ve chladných zemích.";
 "Effectiveness of disease in Humid countries." = "Účinnost nákazy v zemích s vlhkým podnebím.";
 "Effectiveness of disease in Arid countries." = "Účinnost nákazy v zemích se suchým podnebím.";
-"Affects ability of disease to cross land borders." = "Ovlivňuje schopnost nákazy šířit se přes hranice.";
-"Affects ability of disease to spread via plane." = "Ovlivňuje schopnost nákazy šířit se letadlem.";
-"Affects ability of disease to spread by boat." = "Ovlivňuje schopnost nákazy šířit se lodí.";
+"Affects ability of disease to cross land borders." = "Určuje, jak snadno se nákaza šíří do sousedních zemí přes společnou hranici.";
+"Affects ability of disease to spread via plane." = "Určuje, jak snadno se nákaza šíří leteckou dopravou.";
+"Affects ability of disease to spread by boat." = "Určuje, jak snadno se nákaza šíří lodní dopravou.";
 "The Cure is the biggest and most important Plague Inc. expansion I’ve ever made. You can play it for free until the situation is under control.\nJames (the designer)" = "The Cure je největší a nejdůležitější rozšíření pro Plague Inc., které jsem kdy udělal. Můžete jej hrát zdarma do té doby, než bude situace pod kontrolou.\nJames (designer)";
 "Neuropathic effects in the brain stem cause loss of consciousness and sometimes death" = "Neuropatické vlivy na mozkový kmen způsobují ztrátu vědomí a někdy i smrt.";
 "Thanks to: %s" = "Díky patří následujícím: %s";
@@ -6665,8 +6661,8 @@
 "Severity growth" = "Růst závažnosti";
 "Lethality growth" = "Růst nebezpečnosti";
 "Land Transmission" = "Přenos půdou";
-"Ship transmission" = "Přenos lodí";
-"Plane transmission" = "Přenos letadlem";
+"Ship transmission" = "Šíření lodní dopravou";
+"Plane transmission" = "Šíření leteckou dopravou";
 "Cure Complexity" = "Složitost léčby";
 "Reward Available" = "Dostupná odměna";
 "Rewards Available!" = "Dostupné odměny!";
@@ -6763,10 +6759,10 @@
 "Reduces Mutation chance" = "Snižuje pravděpodobnost mutace";
 "Increases Air transmission rate" = "Zvyšuje míru přenosu vzduchem";
 "Increases Water transmission rate" = "Zvyšuje míru přenosu vodou";
-"Increases Land transmission rate" = "Zvyšuje míru přenosu půdou";
+"Increases Land transmission rate" = "Zvyšuje míru přenosu po souši";
 "Reduces Air transmission rate" = "Snižuje míru přenosu vzduchem";
 "Reduces Water transmission rate" = "Snižuje míru přenosu vodou";
-"Reduces Land transmission rate" = "Snižuje míru přenosu půdou";
+"Reduces Land transmission rate" = "Snižuje míru přenosu po souši";
 "Lethality increases much slower" = "Nebezpečnost stoupá výrazně pomaleji";
 "Increases Infectivity in the starting country" = "Zvyšuje nakažlivost v počáteční zemi";
 "Gain more DNA from the starting country" = "Získej více bodů DNA z počáteční země";
@@ -6840,7 +6836,7 @@
 "AGI" = "AGI";
 "Cure Research continues even if everyone in a country is killed" = "Vývoj léku pokračuje i pokud jsou všichni v zemi mrtví";
 "Trait bonus: Increase Infectivity" = "Bonus pro vlastnost: Zvýšení nakažlivosti";
-"Trait bonus: Increase Plane Transmission" = "Bonus pro vlastnost: Zlepšení přenosu letadlem";
+"Trait bonus: Increase Plane Transmission" = "Bonus pro vlastnost: Nákaza se snáze šíří leteckou dopravou";
 "Trait bonus: Increase effectiveness in Arid countries" = "Bonus pro vlastnost: Zvýšení efektivity v zemích se suchým podnebím";
 "Trait bonus: Increase Land Transmission" = "Bonus pro vlastnost: Zlepšení přenosu půdou";
 "Trait bonus: Increase Mutation Chance" = "Bonus pro vlastnost: Zvýšení pravděpodobnosti mutace";
@@ -6848,7 +6844,7 @@
 "Trait bonus: Increase effectiveness in Hot countries" = "Bonus pro vlastnost: Zvýšení efektivity v zemích s horkým podnebím";
 "Trait bonus: Increase effectiveness in Rural countries" = "Bonus pro vlastnost: Zvýšení efektivity v zemích se životem na vesnici";
 "Trait bonus: Increase effectiveness in Urban countries" = "Bonus pro vlastnost: Zvýšení efektivity v zemích se životem ve městě";
-"Trait bonus: Increase Ship Transmission" = "Bonus pro vlastnost: Zlepšení přenosu lodí";
+"Trait bonus: Increase Ship Transmission" = "Bonus pro vlastnost: Nákaza se snáze šíří lodní dopravou";
 "Trait bonus: Decrease DNA Cost" = "Bonus pro vlastnost: Snížení ceny";
 "Trait bonus: Increase effectiveness in Humid countries" = "Bonus pro vlastnost: Zvýšení efektivity v zemích s vlhkým podnebím";
 "Trait bonus: Increase effectiveness in Cold countries" = "Bonus pro vlastnost: Zvýšení efektivity v zemích se studeným podnebím";
@@ -6903,8 +6899,8 @@
 "Gene bonus: Increase DNA from popping red, biohazard bubbles" = "Bonus pro gen: Navýšení bodů DNA při praskání červených balónků";
 "Gene bonus: Increase DNA from Orange and Red bubbles" = "Bonus pro gen: Navýšení bodů DNA při praskání oranžových a červených balónků";
 "Gene bonus: Increase Land Transmission" = "Bonus pro gen: Zlepšení přenosu půdou";
-"Gene bonus: Increase Plane Transmission" = "Bonus pro gen: Zlepšení přenosu letadlem";
-"Gene bonus: Increase Ship Transmission" = "Bonus pro gen: Zlepšení přenosu lodí";
+"Gene bonus: Increase Plane Transmission" = "Bonus pro gen: Nákaza se snáze šíří leteckou dopravou";
+"Gene bonus: Increase Ship Transmission" = "Bonus pro gen: Nákaza se snáze šíří lodní dopravou";
 "Gene bonus: Increase chance to cross a closed Land border" = "Bonus pro gen: Zvýšení pravděpodobnosti překročit zavřené hranice";
 "Gene bonus: Increase starting country Infectivity" = "Bonus pro gen: Zvýšení nakažlivosti v počáteční zemi";
 "Gene bonus: Increase chance of bonus DNA when devolving" = "Bonus pro gen: Zvýšení pravděpodobnosti zisku bonusových bodů DNA při degeneraci";
@@ -6947,10 +6943,10 @@
 "Origin bonus: Severity grows more slowly when traits evolved" = "Bonus pro původ: Závažnost roste při vývoji vlastností pomaleji";
 "Origin bonus: Lethalty grows more quickly when traits evolved" = "Bonus pro původ: Nebezpečnost roste při vývoji vlastností rychleji";
 "Origin bonus: Increase Land based transmission" = "Bonus pro původ: Zlepšení přenosu půdou";
-"Sea Transmission" = "Přenos vodou";
-"Origin bonus: Increase Ship based transmission" = "Bonus pro původ: Zlepšení přenosu vodou";
-"Air Transmission" = "Přenos vzduchem";
-"Origin bonus: Increase Plane based transmission" = "Bonus pro původ: Zlepšení přenosu vzduchem";
+"Sea Transmission" = "Šíření lodní dopravou";
+"Origin bonus: Increase Ship based transmission" = "Bonus pro původ: Nákaza se snáze šíří lodní dopravou";
+"Air Transmission" = "Šíření leteckou dopravou";
+"Origin bonus: Increase Plane based transmission" = "Bonus pro původ: Nákaza se snáze šíří leteckou dopravou";
 "Origin bonus: Increase starting DNA" = "Bonus pro původ: Zvýšení počátečních bodů DNA";
 "Origin bonus: Increase number of people infected at start" = "Bonus pro původ: Zvýšení počtu nakažených na začátku";
 "Origin bonus: Increase Cure research required" = "Bonus pro původ: Zvýšení požadavků na výzkum";
@@ -6983,6 +6979,7 @@
 "Child befriends Skeleton" = "Dítě se skamarádilo s kostlivcem";
 "Vegetables being hidden in Halloween candy, claims conspiracy theorist" = "Konspirátoři tvrdí, že se v halloweenských sladkostech skrývá zelenina";
 "Study: 80% of online arguments are 'two chatbots yelling'" = "Studie: 80% online hádek jsou „dva křičící chatboti“";
+"Study: 80%% of online arguments are 'two chatbots yelling'" = "Studie: 80%% online hádek jsou „dva křičící chatboti“";
 "Kpop group excommunicated by Pope" = "Kpop skupina exkomunikována papežem";
 "Missing child emerges from Mt. Ebott unharmed" = "Ztracené dítě se vrátilo z hory Ebott nezraněné";
 "100 people dropped on island, all k-pop fans" = "100 vysazeno na ostrov, všichni jsou fanoušky k-pop";
@@ -7400,7 +7397,7 @@
 "'Heroes' thanked for fighting %s" = "Poděkování hrdinům za bojování proti nákaze %s";
 "'Cavemen infected with %s'" = "'Cavemen infected with %s'";
 "Customise your plague by modifying its genetic code. Select a space to insert a gene" = "Customise your plague by modifying its genetic code. Select a space to insert a gene";
-"How good are you at Plague Inc.!? Here you can see how much of the game you have completed and which areas you still need to work on.Complete the challenges to become a Plague Inc. master and remember - if you don't like a challenge just press the refresh button to get a new one.Good luck!" = "How good are you at Plague Inc.!? Here you can see how much of the game you have completed and which areas you still need to work on.Complete the challenges to become a Plague Inc. master and remember - if you don't like a challenge just press the refresh button to get a new one.Good luck!";
+"How good are you at Plague Inc.!? Here you can see how much of the game you have completed and which areas you still need to work on.  Complete the challenges to become a Plague Inc. master and remember - if you don't like a challenge just press the refresh button to get a new one.  Good luck!" = "Jak dobří jste v Plague Inc.!? Zde můžete vidět, kolik ze hry jste už dokončili a na kterých oblastech ještě musíte zapracovat.  Plňte výzvy, abyste se stali mistrem Plague Inc., a pamatujte – pokud se vám nějaká výzva nelíbí, stačí stisknout tlačítko obnovit a dostanete novou.  Hodně štěstí!";
 "New robotic juicer banned in 17 countries after a UN report highlighted its 'profoundly disturbing' behaviour. Authorities trying to restrict access to the .CAD file" = "New robotic juicer banned in 17 countries after a UN report highlighted its 'profoundly disturbing' behaviour. Authorities trying to restrict access to the .CAD file";
 "'Super Science' utopia in %s" = "Utopie „supervědy“ v zemi %s";
 "'Super Science' utopia destroyed!" = "Utopie „supervědy“ zničena!";
@@ -7415,12 +7412,12 @@
 "infection" = "infekce";
 "'Proximity sirens' used in parks" = "'Proximity sirens' used in parks";
 "'Disinfection robots' approved" = "'Disinfection robots' approved";
-"Pathogen avoids cellular breakdown in high temperatures. Increased effectiveness in hot climates" = "Patogen zabraňuje buněčnému rozkladu při vysokých teplotách. Zvýšená účinnost v horkém podnebí";
-"Genetic Hardening 1" = "Genetické vyztužení 1";
-"Genetic Hardening 2" = "Genetické vyztužení 2";
-"Pockets of infected flesh are painful and act as breeding grounds for the pathogen, increasing infection rates when burst" = "Bolestivé kapsy v nakažené tkáni jsou dobrým prostředím pro růst patogenu. Při roztržení zvyšují výskyt infekce";
-"Sign up influential personalities, journalists and writers, to support your misinformation\nSlightly increase Virality and Plausibility." = "Přemluv vlivné osobnosti, novináře a spisovatele, aby podpořili tvoje dezinformace\nMírně zvyšuje viralitu a věrohodnost.";
-"Genetic Hardening" = "Genetické vyztužení";
+"Pathogen avoids cellular breakdown in high temperatures.  Increased effectiveness in hot climates" = "Patogen zabraňuje buněčnému rozkladu při vysokých teplotách. Zvýšená účinnost v horkém podnebí";
+"Genetic  Hardening 1" = "Genetické vyztužení 1";
+"Genetic  Hardening 2" = "Genetické vyztužení 2";
+"Pockets of infected flesh are painful and act as  breeding grounds for the pathogen, increasing infection rates when burst" = "Bolestivé kapsy v nakažené tkáni jsou dobrým prostředím pro růst patogenu. Při roztržení zvyšují výskyt infekce";
+"Sign up influential personalities, journalists and writers, to support  your misinformation\nSlightly increase Virality and Plausibility." = "Přemluv vlivné osobnosti, novináře a spisovatele, aby podpořili tvoje dezinformace\nMírně zvyšuje viralitu a věrohodnost.";
+"Genetic  Hardening" = "Genetické vyztužení";
 "Hypersensitivity" = "Přecitlivělost";
 "You are an ancient virus that has been frozen for 30,000 years. Repair your damaged DNA to restore traits from your distant past." = "Hraješ za starověký virus, který byl 30 000 let zmrazen. Oprav svoje poškozené DNA a získej zpět své vlastnosti z daleké minulosti.";
 "Oil drilling in the Siberian permafrost releases you. Highly resistant to cold, you will struggle to infect warmer climates." = "Vysvobodila tě těžba ropy v sibiřském permafrostu. Jelikož jsi velmi odolný vůči chladu, budeš mít problémy s nakažením zemí s teplým podnebím.";
@@ -8246,6 +8243,8 @@
 "FE_Unplayed String " = "Nehráno";
 "FE_Unpublished_Warning_Title" = "Nevydaný scénář";
 "FE_Unpublished_Warning_Text" = "Scénář nebyl publikován a není jej možná hrát.";
+"FE_Scenario_Too_Old_Title" = "Příliš starý scénář";
+"FE_Scenario_Too_Old_Text" = "Tento scénář bohužel vznikl ve velmi staré verzi editoru scénářů a už ho nelze hrát. Co takhle vyzkoušet některý z novějších scénářů ve službě Steam Workshop?";
 "FE_Scenario_Information" = "Získávání informací o scénáři.";
 "IG_MouseOver_Help_Game_Speed_Pause" = "Pauza";
 "IG_MouseOver_Help_Game_Speed_Play" = "Hrát";
@@ -9416,11 +9415,11 @@
 // ANTIVAX DLC
 "Trait: Decrease Lethality" = "Vlastnost: Snížení smrtnosti";
 "New 'love' disease spotted in %s" = "Na území %s byla zaznamenána nová nákaza 'lásky'";
-"A social distancing team in %s has found a new disease which has been named %s. It appears to be making people overly affectionate and is a threat to personal boundaries. No other countries have reported this disease" = "Tým pro sociální distancování v zemi %s objevil novou nákazu s názvem %s. Zdá se, že u lidí vyvolává přehnanou náklonnost a ohrožuje osobní hranice. Žádné jiné země tuto nákazu nehlásí";
+"A social distancing team in %s has found a new disease which has been named %s.  It appears to be making people overly affectionate and is a threat to personal boundaries. No other countries have reported this disease" = "Tým pro sociální distancování v zemi %s objevil novou nákazu s názvem %s. Zdá se, že u lidí vyvolává přehnanou náklonnost a ohrožuje osobní hranice. Žádné jiné země tuto nákazu nehlásí";
 "New 'love' disease spreading" = "Nová nákaza 'lásky' se šíří";
-"A social distancing team in %s has found a new disease which has been named %s. It appears to be making people overly affectionate and is a threat to personal boundaries. Other countries are also reporting this disease" = "Tým pro sociální distancování v zemi %s objevil novou nákazu s názvem %s. Zdá se, že u lidí vyvolává přehnanou náklonnost a ohrožuje osobní hranice. Tuto nákazu hlásí i další země";
-"A social distancing team in %s has identified a new disease which has been named %s. It is making people extremely affectionate and is a threat to personal space. Other countries are also reporting this disease" = "Tým pro sociální distancování v zemi %s identifikoval novou nákazu s názvem %s. U lidí vyvolává mimořádnou náklonnost a ohrožuje osobní prostor. Tuto nákazu hlásí i další země";
-"A social distancing team in %s has identified a new disease which has been named %s. It is making people extremely affectionate and is a threat to personal space. No other countries are reporting this disease" = "Tým pro sociální distancování v zemi %s identifikoval novou nákazu s názvem %s. U lidí vyvolává mimořádnou náklonnost a ohrožuje osobní prostor. Žádné jiné země tuto nákazu nehlásí";
+"A social distancing team in %s has found a new disease which has been named %s.  It appears to be making people overly affectionate and is a threat to personal boundaries. Other countries are also reporting this disease" = "Tým pro sociální distancování v zemi %s objevil novou nákazu s názvem %s. Zdá se, že u lidí vyvolává přehnanou náklonnost a ohrožuje osobní hranice. Tuto nákazu hlásí i další země";
+"A social distancing team in %s has identified a new disease which has been named %s.  It is making people extremely affectionate and is a threat to personal space. Other countries are also reporting this disease" = "Tým pro sociální distancování v zemi %s identifikoval novou nákazu s názvem %s. U lidí vyvolává mimořádnou náklonnost a ohrožuje osobní prostor. Tuto nákazu hlásí i další země";
+"A social distancing team in %s has identified a new disease which has been named %s.  It is making people extremely affectionate and is a threat to personal space. No other countries are reporting this disease" = "Tým pro sociální distancování v zemi %s identifikoval novou nákazu s názvem %s. U lidí vyvolává mimořádnou náklonnost a ohrožuje osobní prostor. Žádné jiné země tuto nákazu nehlásí";
 "Social distancing advocates are holding a %s awareness day to raise the profile of this disease and encourage development of a cure" = "Zastánci sociálního odstupu pořádají osvětový den věnovaný %s, aby zviditelnili tuto nákazu a podpořili vývoj léku";
 "%s overwhelmed with love" = "Země %s je zahlcena láskou";
 "%s has been overwhelmed with love and cuddles due to %s. No cure research is happening." = "Zemi %s kvůli nákaze %s zaplavila láska a mazlení. Výzkum léku neprobíhá.";
@@ -10195,7 +10194,6 @@
 "Templars' Ritual gaining power" = "Rituál templářů sílí";
 "Templars' Ritual gaining power in %s" = "Rituál templářů v zemi %s sílí";
 "The Ritual critical to survival in %s" = "Rituál je pro přežití v zemi %s zásadní";
-"The Ritual critical to survival in %s" = "Rituál je pro přežití v zemi %s zásadní";
 "Templars take over Military" = "Templáři přebírají armádu";
 "Templars take over Military in %s" = "Templáři v zemi %s přebírají armádu";
 "Templars replace Government" = "Templáři nahrazují vládu";
@@ -10345,7 +10343,7 @@
 "It's time to subjugate the world! Unleash a heat-loving, hell-spawned plague to corrupt people, animals and even the world itself.\nSatan is waiting in the depths..." = "Je čas podrobit si svět! Rozpoutejte pekelnou nákazu milující horko a zkažte lidi, zvířata i samotný svět.\nSatan čeká v hlubinách...";
 "Heavens I" = "Nebesa I";
 "Hell begins corrupting the air." = "Peklo začíná kazit vzduch.";
-"Increases infectivity, especially in arid environments and plane transmission" = "Zvyšuje nakažlivost, zejména v suchém prostředí a při přenosu letadly";
+"Increases infectivity, especially in arid environments and plane transmission" = "Nákaza se snáze šíří, zejména v suchých oblastech a po leteckých trasách";
 "Heavens II" = "Nebesa II";
 "Hell intensifies toxification of the atmosphere." = "Peklo zesiluje otravu atmosféry.";
 "Animal Subjects" = "Zvířecí subjekty";
@@ -10371,13 +10369,13 @@
 "More effective in urban regions and increases mutation chance" = "Účinnější v městských oblastech a zvyšuje pravděpodobnost mutace";
 "Vermin II" = "Havěť II";
 "Vermin form organised swarms to attack humans." = "Havěť tvoří organizované roje útočící na lidi.";
-"More effective in urban regions and increases mutation chance" = "Účinnější v městských oblastech a zvyšuje pravděpodobnost mutace";
+"More effective in urban regions and  increases mutation chance" = "Účinnější v městských oblastech a zvyšuje pravděpodobnost mutace";
 "Hell Earth" = "Pekelná Země";
 "The seas and the skies will fall under the Dark Lord's control." = "Moře i nebesa padnou pod kontrolu Temného pána.";
-"More effective in humid & arid climates and plane/ship transmission" = "Účinnější ve vlhkém i suchém podnebí a při přenosu loděmi i letadly";
+"More effective in humid & arid climates and plane/ship transmission" = "Nákaza se snáze šíří ve vlhkém i suchém podnebí a na leteckých i námořních trasách";
 "Sea I" = "Moře I";
 "Cold, dark corners of the ocean begin to connect to Hell." = "Studené a temné kouty oceánu se začínají spojovat s Peklem.";
-"More effective in humid environments and ship transmission" = "Účinnější ve vlhkém prostředí a při přenosu loděmi";
+"More effective in humid environments and ship transmission" = "Nákaza se snáze šíří ve vlhkých oblastech a po námořních trasách";
 "Sea II" = "Moře II";
 "Storms and sea creatures become conduits for transmission." = "Bouře a mořští tvorové se stávají prostředky přenosu.";
 "Hellfire I" = "Oheň pekelný I";
@@ -10482,7 +10480,7 @@
 "Morbilli" = "Morbilli";
 "Wildlife susceptible to infection. Increase infectivity, especially in rural regions and mutation" = "Volně žijící zvířata jsou náchylná k nákaze. Zvyšuje nakažlivost, zejména ve venkovských oblastech, a mutaci";
 "Common flea susceptible to infection. Increase infectivity, especially in urban regions and mutation" = "Běžná blecha je náchylná k nákaze. Zvyšuje nakažlivost, zejména v městských oblastech, a mutaci";
-"Rodents directly susceptible to infection. Increase infectivity, especially in urban regions and mutation" = "Hlodavci jsou přímo náchylní k nákaze. Zvyšuje nakažlivost, zejména v městských oblastech, a mutaci";
+"Rodents directly susceptible to infection.  Increase infectivity, especially in urban regions and mutation" = "Hlodavci jsou přímo náchylní k nákaze. Zvyšuje nakažlivost, zejména v městských oblastech, a mutaci";
 "Necrolysis" = "Nekrolýza";
 "Maculopapular lesions develop into toxic epidermal necrolysis, which blisters and peels skin." = "Makulopapulární léze přecházejí v toxickou epidermální nekrolýzu, která způsobuje puchýře a odlupování kůže.";
 "Resulting in sepsis and organ failure." = "Výsledkem je sepse a selhání orgánů.";
@@ -10542,7 +10540,7 @@
 "Rumoured to be origin of Leprosy." = "Podle pověstí jsou původcem malomocenství.";
 "Increase infectivity, especially in rural regions and mutation" = "Zvyšuje nakažlivost, zejména ve venkovských oblastech, a mutaci";
 "Incorrectly assumed to be a key infection transmission of Leprosy." = "Mylně považováno za hlavní způsob přenosu malomocenství.";
-"Pathogen able to transmit through physical contact. increases infectivity." = "Patogen se dokáže přenášet fyzickým kontaktem. Zvyšuje nakažlivost.";
+"Pathogen able to transmit through physical contact. Increases infectivity." = "Patogen se dokáže přenášet fyzickým kontaktem. Zvyšuje nakažlivost.";
 "Pathogen able to survive on surfaces for long periods of time. Increases infectivity - especially in wealthy and urban environments" = "Patogen dokáže dlouhodobě přežívat na površích. Zvyšuje nakažlivost – zejména v bohatých a městských prostředích";
 "Erythema" = "Erytém";
 "The skin becomes blistered and painful." = "Kůže se pokrývá puchýři a bolí.";
@@ -10553,6 +10551,7 @@
 "Catastrophic collapse of vital bone structures causes body-wide organ failure and rapid death" = "Katastrofální zhroucení životně důležitých kostních struktur způsobuje selhání orgánů v celém těle a rychlou smrt";
 "Pathogen destroys motor neurons to cause paralysis. Significantly harder to cure and can be lethal." = "Patogen ničí motorické neurony a způsobuje ochrnutí. Výrazně těžší vyléčit a může být smrtelný.";
 "Delay the process of paralysis, taking place much later in the incubation period, increasing mobility. Increase infectivity and reduces severity" = "Oddálí proces ochrnutí tak, aby nastával mnohem později v inkubační době, a zvýší pohyblivost. Zvyšuje nakažlivost a snižuje závažnost";
+"Delay the process of paralysis, taking place much later in the incubation period, increasing mobility. Increase infectivity and reduce severity" = "Oddálí proces ochrnutí tak, aby nastával mnohem později v inkubační době, a zvýší pohyblivost. Zvyšuje nakažlivost a snižuje závažnost";
 "Muscle Decay" = "Rozpad svalů";
 "Begin paralysis deeper in muscle tissue, making the process less noticeable to the host. Reduces severity" = "Začne ochrnutí hlouběji ve svalové tkáni, takže je pro hostitele méně nápadné. Snižuje závažnost";
 "Sudden Paralysis" = "Náhlé ochrnutí";
@@ -10575,8 +10574,10 @@
 "An inconsistent and long-incubation period reduces chance of diagnosis, reducing severity but increasing effectiveness of treatment." = "Nejednotná a dlouhá inkubační doba snižuje šanci na diagnózu, snižuje závažnost, ale zvyšuje účinnost léčby.";
 "Incubation 2" = "Inkubace 2";
 "Increase Incubation time and decrease symptomatic time, less severity and increases the opportunity for infection" = "Zvyšuje dobu inkubace a zkracuje symptomatickou fázi, snižuje závažnost a zvyšuje příležitost k nákaze";
+"Increase Incubation time and decrease symptomatic time, less severity. Increases the opportunity for infection" = "Zvyšuje dobu inkubace a zkracuje symptomatickou fázi, snižuje závažnost a zvyšuje příležitost k nákaze";
 "Incubation 3" = "Inkubace 3";
 "Maximise incubation time and minimise symptomatic time, significantly less severity and increases the opportunity for infection" = "Maximalizuje inkubační dobu a minimalizuje symptomatickou fázi, výrazně snižuje závažnost a zvyšuje příležitost k nákaze";
+"Maximise incubation time and minimise symptomatic time, significantly reduce severity and increase the opportunity for infection" = "Maximalizuje inkubační dobu a minimalizuje symptomatickou fázi, výrazně snižuje závažnost a zvyšuje příležitost k nákaze";
 "Pathogen becomes resistant to class 1 and 2 antibacterials. Increase effectiveness in wealthy countries" = "Patogen získává odolnost vůči antibakteriálním látkám třídy 1 a 2. Zvyšuje účinnost v bohatých zemích";
 "Pathogen develops resistance to class 3 and 4 antibacterials. Increase effectiveness in wealthy countries" = "Patogen získává odolnost vůči antibakteriálním látkám třídy 3 a 4. Zvyšuje účinnost v bohatých zemích";
 "Pathogen develops resistance to specialist Leprosy treatments." = "Patogen získává odolnost vůči specializované léčbě malomocenství.";
@@ -10598,9 +10599,9 @@
 "Spend XNA points to unlock powerful abilities for your Xenolith." = "Utrácejte body XNA za odemknutí mocných schopností svého Xenolitu.";
 "Researching %@ will take" = "Výzkum %@ potrvá";
 "Xeno Research" = "Xeno výzkum";
-" Spend XNA points to unlock powerful abilities" = " Utrácejte body XNA za odemknutí mocných schopností";
-" See how humans are responding" = " Podívejte se, jak reagují lidé";
-" Spend XNA points to evolve your Xenolith and help it spread" = " Utrácejte body XNA za vývoj Xenolitu a pomoc s jeho šířením";
+"    Spend XNA points to unlock powerful abilities" = " Utrácejte body XNA za odemknutí mocných schopností";
+"    See how humans are responding" = " Podívejte se, jak reagují lidé";
+"    Spend XNA points to evolve your Xenolith and help it spread" = " Utrácejte body XNA za vývoj Xenolitu a pomoc s jeho šířením";
 "XNA USED" = "VYUŽITO XNA";
 "%DNA XNA Points" = "%DNA bodů XNA";
 "Evolve Structure" = "Vyvinout Strukturu";
@@ -11117,11 +11118,23 @@
 "Pockets of infected flesh appear overnight, greatly reducing the opportunity for treatment." = "Kapsy nakažené tkáně se objevují přes noc a výrazně snižují možnost léčby.";
 "Daily Xeno research" = "Denní xeno výzkum";
 "Shape the future" = "Utvářejte budoucnost";
+"World Is Happy" = "Svět je šťastný";
+"Xenolith - Speedrun" = "Xenolit: rychlostní soutěž";
+"%d%% disrupted" = "Narušení: %d %%";
+"Thanks for your support! I've been working on Plague Inc. since 2011 and have lots more updates planned. Stay Healthy :)" = "Díky za podporu! Na Plague Inc. pracuji už od roku 2011 a v plánu mám ještě spoustu aktualizací. Zůstaň zdravý :)";
+"All Plague types are unlocked!" = "Všechny typy nákaz jsou odemčené!";
+"Unlock the next Plague type now!" = "Odemkni si hned další typ nákazy!";
+"This disease type is locked. Unlock it by beating previous diseases or purchase it now!" = "Tento typ nákazy je zamčený. Odemkneš ho vítězstvím s předchozími nákazami nebo si ho můžeš rovnou koupit!";
+"Authorities link storms to infection" = "Úřady spojují bouře s nákazou";
+"Livestock tempting people into new life" = "Dobytek láká lidi k novému životu";
+"Civilian uprising ongoing in %s" = "V zemi %s probíhá civilní povstání";
+"Crystal Alignment causes infected people to start and accelerate xeno-forming" = "Díky krystalickému zarovnání dokážou nakažení lidé xenoformaci zahájit i urychlit";
+"The Ritual critical to survival" = "Rituál je pro přežití zásadní";
 // Multiplayer
-"Gives pathogen ability to bypass air filters. Increase infectivity, especially for plane transmission" = "Dává patogenu schopnost obejít vzduchové filtry. Zvyšuje nakažlivost, zejména při přenosu letadly";
-"Gives organism ability to survive suspended in air for a long time. Increase infectivity, especially for plane transmission" = "Dává organismu schopnost dlouho přežívat ve vzduchu. Zvyšuje nakažlivost, zejména při přenosu letadly";
-"Pathogen can survive outside the body in fresh, warm water. Increase infectivity, especially for ship transmission" = "Patogen dokáže přežít mimo tělo v čerstvé teplé vodě. Zvyšuje nakažlivost, zejména při přenosu loděmi";
-"Pathogen able to survive in chemically treated water. Increase infectivity, especially for ship transmission" = "Patogen dokáže přežít v chemicky upravené vodě. Zvyšuje nakažlivost, zejména při přenosu loděmi";
+"Gives pathogen ability to bypass air filters. Increase infectivity, especially for plane transmission" = "Dává patogenu schopnost obejít vzduchové filtry. Nákaza se tak snáze šíří, zejména po leteckých trasách";
+"Gives organism ability to survive suspended in air for a long time. Increase infectivity, especially for plane transmission" = "Dává organismu schopnost dlouho přežívat ve vzduchu. Nákaza se tak snáze šíří, zejména po leteckých trasách";
+"Pathogen can survive outside the body in fresh, warm water. Increase infectivity, especially for ship transmission" = "Patogen přežívá i mimo tělo v teplé sladké vodě. Nákaza se tak snáze šíří, zejména po námořních trasách";
+"Pathogen able to survive in chemically treated water. Increase infectivity, especially for ship transmission" = "Patogen dokáže přežít v chemicky upravené vodě. Nákaza se tak snáze šíří, zejména po námořních trasách";
 "Pathogen suspended in expelled liquid particles from victim. Increases infectivity, especially in humid environments" = "Patogen je přítomen ve vykašlaných či vyloučených tekutých částicích oběti. Zvyšuje nakažlivost, zejména ve vlhkém prostředí";
 "Pathogen accelerates replication whilst in expelled droplets. Increases infectivity, especially in humid environments" = "Patogen urychluje množení během pobytu ve vyloučených kapénkách. Zvyšuje nakažlivost, zejména ve vlhkém prostředí";
 "Dust 1" = "Prach 1";
@@ -11215,7 +11228,7 @@
 "Infection Theft 1" = "Krádež nákazy 1";
 "Steal some infectivity from your partner's disease" = "Kradne část nakažlivosti partnerovy nákazy";
 "Infection Theft 2" = "Krádež nákazy 2";
-"Steal a lot of infectivity from your partner's disease" = "Kradne velkou část nakažlivosti partnerovy nákazy";
+"Steal a lot of infectivity from your  partner's disease" = "Kradne velkou část nakažlivosti partnerovy nákazy";
 "Lethal Gift 1" = "Dar smrtnosti 1";
 "Increase Lethality of your partner's disease" = "Zvyšuje smrtnost partnerovy nákazy";
 "Lethal Gift 2" = "Dar smrtnosti 2";
@@ -11227,7 +11240,6 @@
 "Infected people (either disease) travel to a target country. Can only be sent from a country with at least 1,000 infected population" = "Nakažení lidé (obě nákazy) cestují do cílové země. Lze je vyslat jen ze země s alespoň 1 000 nakaženými";
 "Increase infectivity of both diseases in a target country" = "Zvyšuje nakažlivost obou nákaz v cílové zemi";
 "Increase lethality of both diseases in a target country" = "Zvyšuje smrtnost obou nákaz v cílové zemi";
-"Points" = "Body";
 "Aliens & Anti-Vaxxers" = "Mimozemšťané a anti-vaxxeři";
 "DLC: Aliens & Anti-Vaxxers" = "DLC: Mimozemšťané a anti-vaxxeři";
 "Aliens not interested in Earth' says writer" = "'Mimozemšťané o Zemi nemají zájem,' tvrdí spisovatel";
@@ -11256,7 +11268,6 @@
 "Sesame Street Killer' on rampage in New York" = "'Vrah ze Sezamové ulice' řádí v New Yorku";
 "No one predicted this' says man who destroyed Earth" = "'Tohle nikdo nepředvídal,' říká muž, který zničil Zemi";
 "Miracle' cure for %s promised!" = "Slibován 'zázračný' lék na %s!";
-"\u0010Fund traits in the Adaptability tab to slow down Fact Checkers and stop them disproving %s." = "\u0010Financujte vlastnosti na kartě Přizpůsobivost, abyste zpomalili Fact Checkery a zabránili jim vyvrátit %s.";
 "We have always said that the Cure was only free temporarily. However, if you want you can play it one more time ) Please consider supporting our work though!" = "Vždy jsme říkali, že Cure bylo zdarma jen dočasně. Pokud ale chcete, můžete si ho zahrát ještě jednou ) Přesto prosím zvažte podporu naší práce!";
 "Plague Pack 2 Unlock all scenarios" = "Plague Pack 2 odemyká všechny scénáře";
 "The most common plague type resilient and adaptable in all climates." = "Nejběžnější typ nákazy, odolný a přizpůsobivý ve všech podnebích.";
@@ -11265,7 +11276,6 @@
 "Smart' Toaster requires subscription to toast bread" = "'Chytrý' toustovač vyžaduje předplatné k opékání chleba";
 "World's largest onion' revealed to be a leek" = "'Největší cibule světa' se ukázala být pórkem";
 "Prince needs crown' says dentist" = "'Princ potřebuje korunku,' říká zubař";
-"How good are you at Plague Inc.!? Here you can see how much of the game you have completed and which areas you still need to work on.\u2028\u2028Complete the challenges to become a Plague Inc. master and remember - if you don't like a challenge just press the refresh button to get a new one.\u2028\u2028Good luck!" = "Jak dobří jste v Plague Inc.!? Zde můžete vidět, kolik ze hry jste už dokončili a na kterých oblastech ještě musíte zapracovat.\u2028\u2028Plňte výzvy, abyste se stali mistrem Plague Inc., a pamatujte – pokud se vám nějaká výzva nelíbí, stačí stisknout tlačítko obnovit a dostanete novou.\u2028\u2028Hodně štěstí!";
 "Anti-Love Squad' wins uncontested re-election" = "'Anti-Love Squad' bez soupeře znovu zvolena";
 "No one wants to work, slothful behaviour!' claims CEO" = "'Nikomu se nechce pracovat, samá lenost!' tvrdí CEO";
 "No one wants to work' claims CEO" = "'Nikomu se nechce pracovat,' tvrdí CEO";

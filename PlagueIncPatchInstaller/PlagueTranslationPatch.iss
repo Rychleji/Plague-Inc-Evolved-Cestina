@@ -1,7 +1,10 @@
+; Temporarily disabled for the installer comparison. Uncomment to restore the switch.
+; #define EnableLanguageSwitch
+
 [Setup]
 AppId={{CBE77F88-A8FA-4C33-8B38-3E4986B7C246}
-AppName=Čeština pro Plague Inc.: Evolved (verze hry {#PatchVersion})
-AppVerName=Čeština pro Plague Inc.: Evolved (verze hry {#PatchVersion})
+AppName=Čeština pro Plague Inc: Evolved (verze hry {#PatchVersion})
+AppVerName=Čeština pro Plague Inc: Evolved (verze hry {#PatchVersion})
 AppVersion={#PatchVersion}
 AppPublisher=Radim Nyč
 AppPublisherURL=https://lokalizace.net/localizations/plague-inc-evolved
@@ -15,7 +18,7 @@ DisableProgramGroupPage=yes
 DirExistsWarning=no
 
 OutputDir=Output
-OutputBaseFilename=PlagueIncEvolved-Cestina-{#PatchVersion}-EN-PL
+OutputBaseFilename=Čeština Plague Inc Evolved {#PatchVersion}
 
 Compression=lzma2
 SolidCompression=yes
@@ -30,18 +33,20 @@ DisableDirPage=no
 
 VersionInfoCompany=Radim Nyč
 VersionInfoVersion={#PatchVersion}
-VersionInfoDescription=Plague Inc. Evolved čeština {#PatchVersion}
-VersionInfoProductName=Plague Inc. Evolved čeština {#PatchVersion}
+VersionInfoDescription=Plague Inc: Evolved čeština {#PatchVersion}
+VersionInfoProductName=Plague Inc: Evolved čeština {#PatchVersion}
 VersionInfoProductVersion={#PatchVersion}
 
 [Languages]
 Name: "czech"; MessagesFile: "compiler:Languages\Czech.isl"
 
+#ifdef EnableLanguageSwitch
 [Messages]
 WizardSelectTasks=Čeština při spuštění hry
 SelectTasksDesc=Chcete, aby se hra po instalaci spouštěla v češtině?
 SelectTasksLabel2=
 ReadyMemoTasks=Jazyk při spuštění hry:
+#endif
 
 [Files]
 Source: "{#PatcherDir}\LanguagePatcher.exe"; Flags: dontcopy
@@ -53,8 +58,10 @@ Source: "{#UabeaDir}\Mono.Cecil.Rocks.dll"; Flags: dontcopy
 Source: "{#UabeaDir}\classdata.tpk"; Flags: dontcopy
 Source: "AssetsTools-LICENSE.txt"; Flags: dontcopy
 
+#ifdef EnableLanguageSwitch
 [Tasks]
 Name: "activate"; Description: "Automaticky přepnout hru do češtiny"
+#endif
 
 [Code]
 const
@@ -233,7 +240,7 @@ end;
 function InvalidTargetMessage(GameDir: string): string;
 begin
   Result :=
-    'Vybraná složka nevypadá jako instalační složka hry Plague Inc. Evolved.' + #13#10#13#10 +
+    'Vybraná složka nevypadá jako instalační složka hry Plague Inc: Evolved.' + #13#10#13#10 +
     'Instalátor očekává tento soubor:' + #13#10 +
     GetAssetPathFromDir(GameDir) + #13#10#13#10 +
     'Vyberte hlavní složku hry (PlagueInc).';
@@ -295,6 +302,7 @@ begin
   end;
 end;
 
+#ifdef EnableLanguageSwitch
 function WritePlayerPref(const Name, ValueType, Data: string): Boolean;
 var
   ExitCode: Integer;
@@ -304,27 +312,32 @@ begin
     '" /t ' + ValueType + ' /d ' + Data + ' /f /reg:64', '', SW_HIDE, ewWaitUntilTerminated, ExitCode);
   if Result then Result := ExitCode = 0;
 end;
+#endif
 
 procedure CurStepChanged(CurStep: TSetupStep);
 var
-  LanguageName, Encoded, Notice: string;
+  LanguageName, Notice: string;
+#ifdef EnableLanguageSwitch
+  Encoded: string;
+#endif
 begin
   if CurStep <> ssPostInstall then Exit;
-  { Unity stores PlayerPrefs strings as UTF-8 binary, with a terminating zero. }
-  if LanguagePage.SelectedValueIndex = 1 then begin
-    LanguageName := 'Polski';
-    Encoded := '506F6C69736800';
-  end else begin
+  if LanguagePage.SelectedValueIndex = 1 then
+    LanguageName := 'Polski'
+  else
     LanguageName := 'English';
-    Encoded := '456E676C69736800';
-  end;
   if MenuLabelUpdated then LanguageName := 'Čeština'
   else Notice := 'Čeština je nainstalovaná. Položku v nabídce jazyků se nepodařilo přejmenovat.';
+#ifdef EnableLanguageSwitch
   if WizardIsTaskSelected('activate') then begin
+    { Unity stores PlayerPrefs strings as UTF-8 binary, with a terminating zero. }
+    if LanguagePage.SelectedValueIndex = 1 then Encoded := '506F6C69736800'
+    else Encoded := '456E676C69736800';
     if not WritePlayerPref('Pref_Accessability_Language_h688129488', 'REG_BINARY', Encoded) or
        not WritePlayerPref('Pref_Accessability_Language_Initialise_h2846896046', 'REG_DWORD', '1') then
       Notice := Notice + ' Jazyk se nepodařilo nastavit automaticky.';
   end;
+#endif
   if Notice <> '' then
     SuppressibleMsgBox(Trim(Notice) + ' V nastavení hry vyberte ' + LanguageName + '.', mbInformation, MB_OK, IDOK);
 end;

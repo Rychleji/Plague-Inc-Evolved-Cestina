@@ -1,10 +1,15 @@
 ﻿param(
     [string] $GameDirectory = "${env:ProgramFiles(x86)}\Steam\steamapps\common\PlagueInc",
     [ValidateSet('pl', 'en')] [string] $Slot = 'pl',
-    [string] $Installer = "$PSScriptRoot\Output\PlagueIncEvolved-Cestina-1.24.0.9-EN-PL.exe"
+    [string] $Installer,
+    [switch] $ExpectAutomaticSwitch
 )
 
 $ErrorActionPreference = 'Stop'
+if (!$Installer) {
+    $version = (Get-Content -LiteralPath "$PSScriptRoot/../game-version.txt" -Raw).Trim()
+    $Installer = Join-Path $PSScriptRoot "Output/Čeština Plague Inc Evolved $version.exe"
+}
 $Installer = (Get-Item -LiteralPath $Installer).FullName
 $null = Get-Item -LiteralPath (Join-Path $GameDirectory 'PlagueIncEvolved.exe')
 if (Get-Process -Name PlagueIncEvolved -ErrorAction SilentlyContinue) { throw 'Close the running game before testing.' }
@@ -42,19 +47,21 @@ try {
     $prefChanged = $true
     $prefs.SetValue($language, [Text.Encoding]::UTF8.GetBytes($control + [char]0), 'Binary')
     $prefs.SetValue($initialized, 1, 'DWord')
-    $options = '/CURRENTUSER /VERYSILENT /SUPPRESSMSGBOXES /SP- /NORESTART /TASKS="activate" /SLOT=' + $Slot + ' /DIR="' + $copy + '"'
+    $options = '/CURRENTUSER /VERYSILENT /SUPPRESSMSGBOXES /SP- /NORESTART /SLOT=' + $Slot + ' /DIR="' + $copy + '"'
     $setup = Start-Process -FilePath $Installer -ArgumentList $options -WindowStyle Hidden -Wait -PassThru
     if ($setup.ExitCode -ne 0) { throw "Installer exit code $($setup.ExitCode)." }
     $actual = [Text.Encoding]::UTF8.GetString($prefs.GetValue($language)).TrimEnd([char]0)
-    if ($actual -cne $expected -or $prefs.GetValue($initialized) -ne 1) {
-        throw "The installer did not select $expected (stored language: $actual)."
+    $expectedPreference = if ($ExpectAutomaticSwitch) { $expected } else { $control }
+    if ($actual -cne $expectedPreference -or $prefs.GetValue($initialized) -ne 1) {
+        throw "Expected $expectedPreference after installation (stored language: $actual)."
     }
-    Write-Host "Installer changed the preference from $control to $expected."
+    Write-Host "Language preference after installation: $actual."
 
     $log = Join-Path $work 'unity.log'
     $game = Start-Process -FilePath (Join-Path $copy 'PlagueIncEvolved.exe') -WorkingDirectory $copy -PassThru -ArgumentList ('-screen-fullscreen 0 -screen-width 1024 -screen-height 640 -logFile "' + $log + '"')
     $menuName = 'Čeština'
-    Write-Host "Check that the main menu is Czech and Settings shows $menuName as the selected language. Exit the game without changing it."
+    if (!$ExpectAutomaticSwitch) { Write-Host "In Settings, select $menuName manually." }
+    Write-Host "Check that the main menu is Czech and Settings shows $menuName. Then exit the game."
     $game.WaitForExit()
     if ($game.ExitCode -ne 0) { throw "Game exit code $($game.ExitCode)." }
     if (!(Test-Path -LiteralPath $log) -or (Get-Item -LiteralPath $log).Length -eq 0) {
@@ -66,10 +73,10 @@ try {
         if ($active -cne $expected) { throw "The last language reported by Unity was $active. Expected $expected." }
         Write-Host "Unity reported active language $active."
     }
-    if ((Read-Host "Did the game open in Czech with $menuName selected? [y/N]") -ne 'y') {
-        throw 'Czech at launch was not confirmed.'
+    if ((Read-Host "Was the menu in Czech with $menuName selected? [y/N]") -ne 'y') {
+        throw 'Czech menu was not confirmed.'
     }
-    Write-Host "PASS: Czech appeared at launch using the $expected slot."
+    Write-Host "PASS: Czech menu verified using the $expected slot."
 } finally {
     if ($game -and !$game.HasExited) {
         $null = $game.CloseMainWindow()

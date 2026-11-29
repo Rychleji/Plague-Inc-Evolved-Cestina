@@ -16,10 +16,10 @@ internal static class LanguagePatcher
         @"(?:\A|(?<=[\r\n]))[\uFEFF \t]*""(?<key>(?:\\[^\r\n]|[^""\\\r\n])*)""[ \t]*=[ \t]*""(?<value>(?:\\[^\r\n]|[^""\\\r\n])*)""(?=[ \t]*(?:;|[\r\n]|\z))",
         RegexOptions.Compiled);
 
-    private static Dictionary<string, string> ReadExport(string name)
+    private static Dictionary<string, string> ReadTranslation()
     {
         var entries = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-        using (var reader = new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream(name)))
+        using (var reader = new StreamReader(Assembly.GetExecutingAssembly().GetManifestResourceStream("cs")))
         {
             foreach (Match row in Entry.Matches(reader.ReadToEnd()))
             {
@@ -56,28 +56,25 @@ internal static class LanguagePatcher
 
     private static string Translate(string text, string slot)
     {
-        var original = ReadExport("en");
-        var czech = ReadExport("cs");
+        var czech = ReadTranslation();
         if (slot == "pl")
             czech["FE_Options_Accessibility_English"] = "Angličtina";
         int changed = 0, alreadyTranslated = 0, preserved = 0;
         string result = Entry.Replace(text, delegate(Match row)
         {
             string key = row.Groups["key"].Value.TrimEnd(' ');
-            string source, translation;
+            string translation;
             var value = row.Groups["value"];
-            if (!original.TryGetValue(key, out source) || !czech.TryGetValue(key, out translation))
+            if (!czech.TryGetValue(key, out translation))
                 preserved++;
             else if (value.Value == translation)
                 alreadyTranslated++;
-            else if (value.Value == source)
+            else
             {
                 changed++;
                 int offset = value.Index - row.Index;
                 return row.Value.Substring(0, offset) + translation + row.Value.Substring(offset + value.Length);
             }
-            else
-                preserved++;
             return row.Value;
         });
         if (changed + alreadyTranslated == 0)

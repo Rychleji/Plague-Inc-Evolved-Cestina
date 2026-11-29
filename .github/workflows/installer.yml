@@ -7,7 +7,6 @@ on:
       - '.github/workflows/installer.yml'
       - 'Tools/*.ps1'
       - 'PlagueIncPatchInstaller/**'
-      - 'Original lang/**'
       - 'en-sharedassets0.assets-1857.txt'
       - 'game-version.txt'
   workflow_call:
