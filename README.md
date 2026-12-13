@@ -2,7 +2,7 @@
 
 [![Plague Inc: Evolved na Steamu](https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/246620/4c67f0dc09d833b843cf5c3834d95bef246ccd49/header.jpg)](https://store.steampowered.com/app/246620/?l=czech)
 
-První nakažený, první zpráva o epidemii, první závod o lék. S tímhle fanouškovským překladem si zahraješ **Plague Inc: Evolved v češtině**. Překlad vznikl pro **verzi hry 1.24.0.9** na Steamu pro Windows.
+První nakažený, první zpráva o epidemii, první závod o lék. S tímhle fanouškovským překladem si zahraješ **Plague Inc: Evolved v češtině**. **Čeština 1.25** vychází z **verze hry 1.24.0.9** na Steamu pro Windows.
 
 **[Stáhnout nejnovější češtinu][vydani]**
 
@@ -18,7 +18,9 @@ První nakažený, první zpráva o epidemii, první závod o lék. S tímhle fa
 
 ## Po aktualizaci hry
 
-Pokud Steam při aktualizaci obnoví původní texty, spusť znovu instalátor z [nejnovějšího vydání][vydani]. Použije soubory právě nainstalované verze hry. Nové texty z pozdějších verzí se zobrazí anglicky. Pokud se změní formát herních dat, může být potřeba nová verze instalátoru.
+Po aktualizaci hry znovu spusť instalátor z [nejnovějšího vydání][vydani] a vyber stejný jazyk jako při první instalaci. Steam může upravený soubor při aktualizaci přepsat.
+
+Instalátor načte anglické texty ze souboru `PlagueIncEvolved_Data/sharedassets0.assets` v právě nainstalované hře. Podle klíčů k nim přiřadí české překlady a výsledek zapíše zpět do téhož souboru pro vybraný jazyk. Díky tomu by měl fungovat i s novějšími verzemi hry. Nové texty bez překladu zůstanou v angličtině i při instalaci přes polštinu. Pokud se změní formát herních dat, může být potřeba nová verze instalátoru.
 
 ## Jak se vrátit k původnímu jazyku
 
@@ -36,8 +38,8 @@ Na 64bitových Windows s .NET Framework 4.7.2 nebo novějším spusť z kořene 
 
 Skript připraví knihovnu AssetsTools.NET z UABEA v8, sestaví nástroj pro úpravu textů a zabalí ho pomocí Inno Setup 6.7.1. Výsledné `.exe` najdeš v `PlagueIncPatchInstaller/Output`. V GitHub Actions můžeš spustit **Sestavení instalátoru** a stáhnout artefakt `cesky-instalator`. Pro sestavení stačí soubory z repozitáře. Herní data se načtou až při instalaci u hráče.
 
-Cílovou verzi hry určuje jediný řádek v souboru [game-version.txt](game-version.txt). Při sestavení se verze použije v průvodci instalací, v názvu souboru `.exe` i v jeho vlastnostech. Instalátor načte anglické texty přímo z nainstalované hry a podle klíče doplní české znění z překladového souboru. Nové položky, pro které překlad chybí, tak zůstanou v angličtině i při instalaci přes polštinu.
+Verzi češtiny určuje soubor [translation-version.txt](translation-version.txt). Zobrazuje se v průvodci instalací, v názvu souboru `.exe` i v jeho vlastnostech. Soubor [game-version.txt](game-version.txt) uvádí verzi hry, ze které překlad vychází.
 
-Po změně překladu v `en-sharedassets0.assets-1857.txt` nebo cílové verze v `game-version.txt` ve větvi `main` sestaví GitHub Actions instalátor a zveřejní ho. Název vydání uvádí verzi hry a číslo revize překladu, například `1.24.0.9 r.3`. Tomuto vydání odpovídá Git tag `1.24.0.9-cz.r3`.
+Po změně překladu v `en-sharedassets0.assets-1857.txt` nebo některého ze souborů s verzí ve větvi `main` sestaví GitHub Actions instalátor a zveřejní ho. Název vydání uvádí verzi češtiny a číslo revize, například `Čeština 1.25 r.3`. Tomuto vydání odpovídá Git tag `1.25-cz.r3`.
 
 [vydani]: https://github.com/Rychleji/Plague-Inc-Evolved-Cestina/releases/latest

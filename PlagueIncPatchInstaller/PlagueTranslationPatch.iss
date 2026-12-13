@@ -2,9 +2,9 @@
 
 [Setup]
 AppId={{CBE77F88-A8FA-4C33-8B38-3E4986B7C246}
-AppName=Čeština pro Plague Inc: Evolved (verze hry {#PatchVersion})
-AppVerName=Čeština pro Plague Inc: Evolved (verze hry {#PatchVersion})
-AppVersion={#PatchVersion}
+AppName=Čeština pro Plague Inc: Evolved
+AppVerName=Čeština {#TranslationVersion} pro Plague Inc: Evolved
+AppVersion={#TranslationVersion}
 AppPublisher=Radim Nyč
 AppPublisherURL=https://lokalizace.net/localizations/plague-inc-evolved
 AppSupportURL=https://discord.com/invite/uPV75J9
@@ -17,7 +17,7 @@ DisableProgramGroupPage=yes
 DirExistsWarning=no
 
 OutputDir=Output
-OutputBaseFilename=Čeština Plague Inc Evolved {#PatchVersion}
+OutputBaseFilename=Čeština Plague Inc Evolved {#TranslationVersion}
 
 Compression=lzma2
 SolidCompression=yes
@@ -29,18 +29,24 @@ SetupLogging=yes
 SetupMutex=PlagueIncEvolvedCzechInstaller
 ArchitecturesAllowed=x64compatible
 DisableDirPage=no
+DisableWelcomePage=no
 
 VersionInfoCompany=Radim Nyč
-VersionInfoVersion={#PatchVersion}
-VersionInfoDescription=Plague Inc: Evolved čeština {#PatchVersion}
-VersionInfoProductName=Plague Inc: Evolved čeština {#PatchVersion}
-VersionInfoProductVersion={#PatchVersion}
+VersionInfoVersion={#TranslationVersion}
+VersionInfoTextVersion={#TranslationVersion}
+VersionInfoDescription=Instalátor češtiny {#TranslationVersion} pro Plague Inc: Evolved
+VersionInfoProductName=Čeština pro Plague Inc: Evolved
+VersionInfoProductVersion={#TranslationVersion}
+VersionInfoProductTextVersion={#TranslationVersion}
 
 [Languages]
 Name: "czech"; MessagesFile: "compiler:Languages\Czech.isl"
 
-#ifdef EnableLanguageSwitch
 [Messages]
+WelcomeLabel1=Čeština {#TranslationVersion} pro Plague Inc: Evolved
+WelcomeLabel2=Překlad vychází z verze hry {#GameVersion}. Před instalací hru ukončete.%n%nInstalátor zapíše české texty přímo do souboru sharedassets0.assets ve vaší instalaci hry. Texty páruje podle klíčů, takže by měl fungovat i s novějšími verzemi hry. Nové texty bez překladu zůstanou v angličtině.
+FinishedLabelNoIcons=Čeština {#TranslationVersion} je nainstalovaná.%n%nPo aktualizaci hry spusťte instalátor znovu a vyberte stejný jazyk jako při první instalaci. Steam může upravený soubor při aktualizaci přepsat.
+#ifdef EnableLanguageSwitch
 WizardSelectTasks=Čeština při spuštění hry
 SelectTasksDesc=Chcete, aby se hra po instalaci spouštěla v češtině?
 SelectTasksLabel2=
@@ -75,7 +81,7 @@ var
 procedure InitializeWizard;
 begin
   LanguagePage := CreateInputOptionPage(wpSelectDir, 'Který jazyk chcete nahradit češtinou?',
-    'Překlad pro verzi hry {#PatchVersion}',
+    'Čeština {#TranslationVersion} vychází z verze hry {#GameVersion}.',
     'Pokud si chcete ponechat angličtinu, vyberte polštinu.',
     True, False);
   LanguagePage.Add('Angličtinu (English)');

@@ -7,7 +7,7 @@
 
 $ErrorActionPreference = 'Stop'
 if (!$Installer) {
-    $version = (Get-Content -LiteralPath "$PSScriptRoot/../game-version.txt" -Raw).Trim()
+    $version = (Get-Content -LiteralPath "$PSScriptRoot/../translation-version.txt" -Raw).Trim()
     $Installer = Join-Path $PSScriptRoot "Output/Čeština Plague Inc Evolved $version.exe"
 }
 $Installer = (Get-Item -LiteralPath $Installer).FullName

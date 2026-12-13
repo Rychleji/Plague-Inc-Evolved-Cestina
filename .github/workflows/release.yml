@@ -7,6 +7,7 @@ on:
     paths:
       - 'en-sharedassets0.assets-1857.txt'
       - 'game-version.txt'
+      - 'translation-version.txt'
 
 permissions:
   contents: read
@@ -23,6 +24,8 @@ jobs:
     permissions:
       contents: write
     steps:
+      - uses: actions/checkout@v4
+
       - name: Stáhnout sestavený instalátor
         uses: actions/download-artifact@v4
         with:
@@ -36,13 +39,14 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           $ErrorActionPreference = 'Stop'
+          $version = (Get-Content -LiteralPath 'translation-version.txt' -Raw).Trim()
+          $gameVersion = (Get-Content -LiteralPath 'game-version.txt' -Raw).Trim()
           $files = @(Get-ChildItem -LiteralPath installer -File -Filter '*.exe')
-          if ($files.Count -ne 1 -or $files[0].Name -cnotmatch '^Čeština Plague Inc Evolved (\d+\.\d+\.\d+\.\d+)\.exe$') {
-            throw 'Artefakt musí obsahovat právě jeden instalátor s verzí hry v názvu.'
+          if ($files.Count -ne 1 -or $files[0].Name -cne "Čeština Plague Inc Evolved $version.exe") {
+            throw 'Artefakt musí obsahovat právě jeden instalátor s verzí češtiny v názvu.'
           }
-          $version = $Matches[1]
           $revision = $env:GITHUB_RUN_NUMBER
-          $title = "$version r.$revision"
+          $title = "Čeština $version r.$revision"
           $tag = "$version-cz.r$revision"
           $PSNativeCommandUseErrorActionPreference = $false
           $state = gh release view $tag --json isDraft --jq '.isDraft'
@@ -54,7 +58,7 @@ jobs:
           }
           if (!$exists) {
             $notes = @(
-              "Čeština pro **Plague Inc: Evolved** pro verzi hry **$version**, revize překladu **$revision**."
+              "Čeština **$version** pro **Plague Inc: Evolved** vychází z verze hry **$gameVersion**."
               ''
               'V části **Assets** stáhni soubor s příponou **.exe**, ukonči hru a spusť instalaci.'
               ''

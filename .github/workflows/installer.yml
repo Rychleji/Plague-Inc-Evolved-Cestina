@@ -9,6 +9,7 @@ on:
       - 'PlagueIncPatchInstaller/**'
       - 'en-sharedassets0.assets-1857.txt'
       - 'game-version.txt'
+      - 'translation-version.txt'
   workflow_call:
 
 permissions:
