@@ -20,10 +20,10 @@
   </g>
   <g transform="translate(20 72)">
     <text y="20" font-weight="600">Po korektuře</text>
-    <text x="478" y="20" text-anchor="end">364 / 11 245</text>
-    <text x="600" y="20" text-anchor="end" font-weight="600">3,24 %</text>
+    <text x="478" y="20" text-anchor="end">373 / 11 245</text>
+    <text x="600" y="20" text-anchor="end" font-weight="600">3,32 %</text>
     <rect class="track" y="31" width="600" height="12" rx="6"/>
-    <rect y="31" width="19.422" height="12" rx="6" fill="#0d9488"/>
+    <rect y="31" width="19.902" height="12" rx="6" fill="#0d9488"/>
   </g>
   <g transform="translate(20 132)">
     <text y="20" font-weight="600">Ověřeno ve hře</text>
