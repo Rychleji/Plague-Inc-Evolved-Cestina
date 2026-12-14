@@ -6,8 +6,8 @@
 "A poor country. Typically has a hot climate." = "Chudá země. Obvykle má horké podnebí.";
 "A poor country. Typically has a hot, arid climate." = "Chudá země. Obvykle má horké a suché podnebí.";
 "A poor country. Typically has a hot, humid climate." = "Chudá země. Obvykle má horké a vlhké podnebí.";
-"A poor country. Typically has an arid climate." = "Chudá země. Obvykle má vlhké podnebí.";
-"A poor group of countries. Typically has an arid climate." = "Skupina chudých zemí. Obvykle má vlhké podnebí.";
+"A poor country. Typically has an arid climate." = "Chudá země s převážně suchým podnebím.";
+"A poor group of countries. Typically has an arid climate." = "Skupina chudých zemí s převážně suchým podnebím.";
 "A poor, rural country. Typically has a balanced climate." = "Chudá země se životem na venkově. Obvykle má vyvážené podnebí.";
 "A poor, rural country. Typically has a cold, arid climate." = "Chudá země se životem na venkově. Obvykle má studené a suché podnebí.";
 "A poor, rural country. Typically has a hot, arid climate." = "Chudá země se životem na venkově. Obvykle má horké a suché podnebí.";
@@ -2398,7 +2398,7 @@
 "Super Sparrow" = "Supervrabec";
 "Lava God" = "Lávový Bůh";
 "Mr President" = "Pán prezident";
-"Score 3 biohazards in the Black Death scenario" = "Získej 3 biohazardy ve scénáři Černý smrt";
+"Score 3 biohazards in the Black Death scenario" = "Získej ve scénáři Černá smrt 3 biohazardy";
 "Score 3 biohazards in the Pirate Plague scenario" = "Získej 3 biohazardy ve scénáři Pirátský mor";
 "Score 3 biohazards in the Xenophobia scenario" = "Získej 3 biohazardy ve scénáři Xenofobie";
 "Score 3 biohazards in the Volcanic Ash scenario" = "Získej 3 biohazardy ve scénáři Sopečný popel";
@@ -2430,7 +2430,7 @@
 "Unlock Shut Down Everything" = "Odemkni scénář Všechno zavřete";
 "Unlock Who Cares" = "Odemkni scénář Ko(W)ho to zajímá";
 "Unlock Created Equal" = "Odemkni scénář Stvořeni rovni";
-"Unlock the Black Death scenario" = "Odemknout scénář Černý mor";
+"Unlock the Black Death scenario" = "Odemknout scénář Černá smrt";
 "Unlock the Pirate Plague scenario" = "Odemkni scénář Pirátský mor";
 "Unlock the Xenophobia scenario" = "Odemkni scénář Xenofobie";
 "Unlock the Volcanic Ash scenario" = "Odemkni scénář Sopečný prach";
@@ -6060,12 +6060,12 @@
 "%s reviews medical stockpiles" = "%s přezkoumává zdravotnické zásoby";
 "Leader addresses nation" = "Vůdce promlouvá k národu";
 "Leader of %s addresses nation" = "Vůdce %s promlouvá k národu";
-"Shielding guidelines created" = "Vytvoření pokynů pro zastínění";
-"%s creates shielding guidelines" = "%s vytvořil pokyny pro zastínění";
+"Shielding guidelines created" = "Vydány pokyny k ochraně rizikových skupin";
+"%s creates shielding guidelines" = "%s vydává pokyny k ochraně rizikových skupin";
 "Public events cancelled" = "Veřejné události zrušeny";
 "%s cancels public events" = "%s ruší veřejné události";
 "Essential supplies rationed" = "Základní zásoby na příděl";
-"%s rations essential supplies" = "%s příděly základních zásob";
+"%s rations essential supplies" = "%s vydává základní zásoby na příděl";
 "Working from home recommended" = "Je doporučeno pracovat z domova";
 "%s recommends working from home" = "%s doporučuje pracovat z domova";
 "Public transport closed" = "Veřejná doprava uzavřena";
@@ -7682,9 +7682,9 @@
 "IG_Status_No_Research" = "Žádný výzkum";
 "IG_Status_Researching" = "Výzkum";
 "IG_Status_Research_Complete" = "Kompletní";
-"IG_Complete" = "%kompletní";
-"IG_Days_Until_Completion" = "%years roky a %days dnů do dokončení";
-"IG_Days_Until_Completion_Singular" = "%year rok %days dnů do dokončení";
+"IG_Complete" = "%complete";
+"IG_Days_Until_Completion" = "%years let a %days dní do dokončení";
+"IG_Days_Until_Completion_Singular" = "%year rok a %days dní do dokončení";
 "IG_Days_Until_Completion_Days_Only" = "%days dnů do dokončení";
 "IG_Cure_Destroyed" = "ZNIČENO";
 "IG_Cure_Active" = "AKTIVNÍ";
@@ -8094,7 +8094,7 @@
 "STEAM_Bio_Weapon_Title" = "Výhra biozbraně";
 "STEAM_Bio_Weapon_Text" = "Vyhraj hru s biozbraní na normální čí vyšší obtížnost";
 "STEAM_Black_Death_Title" = "Dokonči scénář Černá smrt";
-"STEAM_Black_Death_Text" = "Získej 3 biohazardy ve scénáři Černá smrt";
+"STEAM_Black_Death_Text" = "Získej ve scénáři Černá smrt 3 biohazardy";
 "STEAM_Created_Equal_Title" = "Dokonči scénář Stvořeni rovni";
 "STEAM_Created_Equal_Text" = "Získej 3 biohazardy ve scénáři Stvořeni rovni";
 "STEAM_Global_Warming_Title" = "Dokonči scénář Globální oteplování";
@@ -8337,7 +8337,7 @@
 "IG_Cloud_Save_Replay_Text" = "V cloudových synchronizačních souborech není možnost odpovědi k dispozici.";
 "IG_Insufficient_Data" = "Nedostatek dat k vygenerování grafu";
 "IG_Community_Translations_Message_Title" = "Komunitní překlady";
-"IG_Community_Translations_Message_Text" = "Hra Plague Inc. byla přeložena do %language jazyků členy komunity Plague Inc. Všem, kteří pomohli, děkujeme mnohokrát, hlavně korektorům.\n\Spatříte-li nějaké chyby nebo chcete pomoci s překladem, navštivte stránku pro překlad.";
+"IG_Community_Translations_Message_Text" = "Překlad hry Plague Inc. (%language) vytvořili členové komunity. Velké díky patří všem, kteří se na něm podíleli, zejména korektorům.\n\nPokud objevíte chybu nebo chcete pomoci s překladem, navštivte naši stránku věnovanou překladům.";
 "IG_Community_Translations_Message_Tick_Box" = "Již nezobrazovat tuto zprávu";
 "IG_Community_Translations_Message_Site_Button" = "Stránka překladu";
 "IG_Community_Translations_Message_Close_Button" = "Zavřít";
