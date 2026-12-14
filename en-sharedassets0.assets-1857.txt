@@ -7686,7 +7686,7 @@
 "IG_Days_Until_Completion" = "%years let a %days dní do dokončení";
 "IG_Days_Until_Completion_Singular" = "%year rok a %days dní do dokončení";
 "IG_Days_Until_Completion_Days_Only" = "%days dnů do dokončení";
-"IG_Cure_Destroyed" = "ZNIČENO";
+"IG_Cure_Destroyed" = "ZNIČENÉ";
 "IG_Cure_Active" = "AKTIVNÍ";
 "IG_Cure_Potential" = "POTENCIÁLNÍ";
 "IG_Government" = "VLÁDA";

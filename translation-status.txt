@@ -7686,7 +7686,7 @@
 "IG_Days_Until_Completion" | Reviewed | 2026-12-14
 "IG_Days_Until_Completion_Singular" | Reviewed | 2026-12-14
 "IG_Days_Until_Completion_Days_Only" | Reviewed | 2026-12-14
-"IG_Cure_Destroyed" | Translated | 2026-12-13
+"IG_Cure_Destroyed" | Reviewed | 2026-12-14
 "IG_Cure_Active" | Translated | 2026-12-13
 "IG_Cure_Potential" | Translated | 2026-12-13
 "IG_Government" | Translated | 2026-12-13
